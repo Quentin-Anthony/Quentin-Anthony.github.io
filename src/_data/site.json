@@ -1,0 +1,53 @@
+{
+  "name": "Quentin Anthony",
+  "url": "https://quentin-anthony.github.io",
+  "description": "Papers, code, and notes on distributed training, GPU kernels, and model architecture.",
+  "headshot": "/assets/headshot.jpg",
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:qubitquentin@gmail.com"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/QuentinAnthon15"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Quentin-Anthony"
+    },
+    {
+      "label": "Scholar",
+      "url": "https://scholar.google.com/citations?user=GDm6BIAAAAAJ"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/quentin-anthony"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/qanthony"
+    },
+    {
+      "label": "RSS",
+      "url": "/feed.xml"
+    }
+  ],
+  "affiliations": [
+    {
+      "role": "CTO",
+      "org": "Zyphra",
+      "url": "https://www.zyphra.com"
+    },
+    {
+      "role": "Head of HPC",
+      "org": "EleutherAI",
+      "url": "https://www.eleuther.ai"
+    },
+    {
+      "role": "PhD student",
+      "org": "Ohio State NOWLAB",
+      "url": "https://nowlab.cse.ohio-state.edu"
+    }
+  ]
+}

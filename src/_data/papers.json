@@ -1,0 +1,394 @@
+[
+  {
+    "title": "DATune: Performance Characterization and Autotuning for Edge Inference in Digital Agriculture",
+    "authors": "Q Anthony, T Chen, DK Panda",
+    "venue": "HiPC 2026",
+    "year": 2026,
+    "url": null
+  },
+  {
+    "title": "Scaling Block Diffusion Large Language Models using 3D Hierarchical Parallelism",
+    "authors": "S Mohammad, Q Anthony, D Panda",
+    "venue": "",
+    "year": 2026,
+    "url": null
+  },
+  {
+    "title": "ZYFA: Speed and Accuracy of FP8 FlashAttention on AMD CDNA4",
+    "authors": "Q Anthony, G Bikshandi, P Medepalli, S Ebert",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.07496"
+  },
+  {
+    "title": "Expert Coupling in MoE Pretraining: Reducing All-to-All Overhead with Correlated Placement and Token Shuffling",
+    "authors": "R Gulhane, Q Anthony, B Millidge",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.09372"
+  },
+  {
+    "title": "Training Foundation Models on a Full-Stack AMD Platform: Compute, Networking, and System Design",
+    "authors": "Q Anthony, Y Tokpanov, S Szot, S Rajagopal, P Medepalli, A Golubeva, et al.",
+    "venue": "ISC 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2511.17127"
+  },
+  {
+    "title": "PyLO: Towards Accessible Learned Optimizers in PyTorch",
+    "authors": "P Janson, B Thérien, Q Anthony, X Huang, A Moudgil, E Belilovsky",
+    "venue": "MLSys 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2506.10315"
+  },
+  {
+    "title": "ZAYA1-8B Technical Report",
+    "authors": "R Washbourne, R Iyer, T Figliolia, H Zheng, R Lorig-Roach, S Yang, et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.05365"
+  },
+  {
+    "title": "Folding Tensor and Sequence Parallelism for Memory-Efficient Transformer Training & Inference",
+    "authors": "V Shyam, A Golubeva, Q Anthony",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2604.26294"
+  },
+  {
+    "title": "Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs",
+    "authors": "K O'Brien, S Casper, Q Anthony, T Korbak, R Kirk, X Davies, I Mishra, et al.",
+    "venue": "ICLR 2026",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2508.06601"
+  },
+  {
+    "title": "Covenant-72B: Pre-Training a 72B LLM with Trustless Peers Over-the-Internet",
+    "authors": "J Lidin, A Sarfi, E Miahi, Q Anthony, S Chauhan, E Pappas, B Thérien, et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.08163"
+  },
+  {
+    "title": "Supporting Ultra-High-Resolution Digital Agriculture Tasks with Fully Synthetic Curriculum Learning",
+    "authors": "J Hatef, Q Anthony, N Alnaasan, D Panda",
+    "venue": "WACV 2026",
+    "year": 2026,
+    "url": null
+  },
+  {
+    "title": "Compressed Convolutional Attention: Efficient Attention in a Compressed Latent Space",
+    "authors": "T Figliolia, N Alonso, R Iyer, Q Anthony, B Millidge",
+    "venue": "arXiv",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.04476"
+  },
+  {
+    "title": "HARVEST Inference: Characterizing Digital Agriculture Workloads across Compute Continuum",
+    "authors": "T Chen, Q Anthony, DK Panda",
+    "venue": "ICPP Workshops 2025",
+    "year": 2025,
+    "url": null
+  },
+  {
+    "title": "Characterizing Communication Patterns in Distributed Large Language Model Inference",
+    "authors": "L Xu, KK Suresh, Q Anthony, N Alnaasan, DK Panda",
+    "venue": "HOTI 2025",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2507.14392"
+  },
+  {
+    "title": "Understanding and Characterizing Communication Characteristics for Distributed Transformer Models",
+    "authors": "Q Anthony, B Michalowicz, J Hatef, L Xu, M Abduljabbar, A Shafi, et al.",
+    "venue": "IEEE Micro 45(2), 2025",
+    "year": 2025,
+    "url": null
+  },
+  {
+    "title": "CHIRP: A Fine-Grained Benchmark for Open-Ended Response Evaluation in Vision-Language Models",
+    "authors": "A Roger, P Humane, DZ Kaplan, K Gupta, Q Sun, G Adamopoulos, et al.",
+    "venue": "arXiv",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2501.09672"
+  },
+  {
+    "title": "Robin: A Suite of Multi-Scale Vision-Language Models and the CHIRP Evaluation Benchmark",
+    "authors": "A Roger, DZ Kaplan, P Humane, K Gupta, Q Sun, G Adamopoulos, et al.",
+    "venue": "",
+    "year": 2025,
+    "url": null
+  },
+  {
+    "title": "Scaling Large Language Model Training on Frontier with Low-Bandwidth Partitioning",
+    "authors": "L Xu, Q Anthony, J Hatef, A Shafi, H Subramoni, DK Panda",
+    "venue": "HiPC 2024",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2501.04266"
+  },
+  {
+    "title": "RedPajama: An Open Dataset for Training Large Language Models",
+    "authors": "M Weber, DY Fu, Q Anthony, Y Oren, S Adams, A Alexandrov, X Lyu, et al.",
+    "venue": "NeurIPS 2024 Datasets and Benchmarks",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2411.12372"
+  },
+  {
+    "title": "The Zamba2 Suite: Technical Report",
+    "authors": "P Glorioso, Q Anthony, Y Tokpanov, A Golubeva, V Shyam, J Whittington, et al.",
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2411.15242"
+  },
+  {
+    "title": "Zyda-2: A 5 Trillion Token High-Quality Dataset",
+    "authors": "Y Tokpanov, P Glorioso, Q Anthony, B Millidge",
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2411.06068"
+  },
+  {
+    "title": "Demystifying the Communication Characteristics for Distributed Transformer Models",
+    "authors": "Q Anthony, B Michalowicz, J Hatef, L Xu, M Abduljabbar, A Shafi, et al.",
+    "venue": "HOTI 2024",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2408.10197"
+  },
+  {
+    "title": "The Case for Co-Designing Model Architectures with Hardware",
+    "authors": "Q Anthony, J Hatef, D Narayanan, S Biderman, S Bekman, J Yin, A Shafi, et al.",
+    "venue": "ICPP 2024",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2401.14489"
+  },
+  {
+    "title": "Tree Attention: Topology-Aware Decoding for Long-Context Attention on GPU Clusters",
+    "authors": "V Shyam, J Pilault, E Shepperd, Q Anthony, B Millidge",
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2408.04093"
+  },
+  {
+    "title": "Infer-HiRes: Accelerating Inference for High-Resolution Images with Quantization and Distributed Deep Learning",
+    "authors": "R Gulhane, Q Anthony, A Shafi, H Subramoni, DK Panda",
+    "venue": "PEARC 2024",
+    "year": 2024,
+    "url": null
+  },
+  {
+    "title": "Zyda: A 1.3T Dataset for Open Language Modeling",
+    "authors": "Y Tokpanov, B Millidge, P Glorioso, J Pilault, A Ibrahim, J Whittington, et al.",
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.01981"
+  },
+  {
+    "title": "Comparative Study of Large Language Model Architectures on Frontier",
+    "authors": "J Yin, A Bose, G Cong, I Lyngaas, Q Anthony",
+    "venue": "IPDPS 2024",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2402.00691"
+  },
+  {
+    "title": "Exploiting Inter-Layer Expert Affinity for Accelerating Mixture-of-Experts Model Inference",
+    "authors": "J Yao, Q Anthony, A Shafi, H Subramoni, DK Panda",
+    "venue": "IPDPS 2024",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2401.08383"
+  },
+  {
+    "title": "Zamba: A Compact 7B SSM Hybrid Model",
+    "authors": "P Glorioso, Q Anthony, Y Tokpanov, J Whittington, J Pilault, A Ibrahim, et al.",
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2405.16712"
+  },
+  {
+    "title": "Accelerating Large Language Model Training with Hybrid GPU-Based Compression",
+    "authors": "L Xu, Q Anthony, Q Zhou, N Alnaasan, R Gulhane, A Shafi, H Subramoni, et al.",
+    "venue": "CCGrid 2024",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2409.02423"
+  },
+  {
+    "title": "Eagle and Finch: RWKV with Matrix-Valued States and Dynamic Recurrence",
+    "authors": "B Peng, D Goldstein, Q Anthony, A Albalak, E Alcaide, S Biderman, et al.",
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2404.05892"
+  },
+  {
+    "title": "Simple and Scalable Strategies to Continually Pre-Train Large Language Models",
+    "authors": "A Ibrahim, B Thérien, K Gupta, ML Richter, Q Anthony, T Lesort, et al.",
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2403.08763"
+  },
+  {
+    "title": "BlackMamba: Mixture of Experts for State-Space Models",
+    "authors": "Q Anthony, Y Tokpanov, P Glorioso, B Millidge",
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2402.01771"
+  },
+  {
+    "title": "trlX: A Framework for Large Scale Reinforcement Learning from Human Feedback",
+    "authors": "A Havrilla, M Zhuravinskyi, D Phung, A Tiwari, J Tow, S Biderman, Q Anthony, L Castricato",
+    "venue": "EMNLP 2023",
+    "year": 2023,
+    "url": null
+  },
+  {
+    "title": "RWKV: Reinventing RNNs for the Transformer Era",
+    "authors": "B Peng, E Alcaide, Q Anthony, A Albalak, S Arcadinho, S Biderman, et al.",
+    "venue": "Findings of EMNLP 2023",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2305.13048"
+  },
+  {
+    "title": "Continual Pre-Training of Large Language Models: How to (re)warm your model?",
+    "authors": "K Gupta, B Thérien, A Ibrahim, ML Richter, Q Anthony, E Belilovsky, I Rish, et al.",
+    "venue": "",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2308.04014"
+  },
+  {
+    "title": "Accelerating Distributed Deep Learning Training with Compression Assisted Allgather and Reduce-Scatter Communication",
+    "authors": "Q Zhou, Q Anthony, L Xu, A Shafi, M Abduljabbar, H Subramoni, et al.",
+    "venue": "IPDPS 2023",
+    "year": 2023,
+    "url": null
+  },
+  {
+    "title": "MCR-DL: Mix-and-Match Communication Runtime for Deep Learning",
+    "authors": "Q Anthony, AA Awan, J Rasley, Y He, A Shafi, M Abduljabbar, et al.",
+    "venue": "IPDPS 2023",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2303.08374"
+  },
+  {
+    "title": "ScaMP: Scalable Meta-Parallelism for Deep Learning Search",
+    "authors": "Q Anthony, L Xu, A Shafi, H Subramoni, D Panda",
+    "venue": "CCGrid 2023",
+    "year": 2023,
+    "url": null
+  },
+  {
+    "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+    "authors": "S Biderman, H Schoelkopf, Q Anthony, H Bradley, K O'Brien, E Hallahan, et al.",
+    "venue": "ICML 2023",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2304.01373"
+  },
+  {
+    "title": "Emergent and Predictable Memorization in Large Language Models",
+    "authors": "S Biderman, US Prashanth, L Sutawika, H Schoelkopf, Q Anthony, et al.",
+    "venue": "NeurIPS 2023",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2304.11158"
+  },
+  {
+    "title": "Accelerating Broadcast Communication with GPU Compression for Deep Learning Workloads",
+    "authors": "Q Zhou, Q Anthony, A Shafi, H Subramoni, DK Panda",
+    "venue": "HiPC 2022",
+    "year": 2022,
+    "url": null
+  },
+  {
+    "title": "Highly Efficient Alltoall and Alltoallv Communication Algorithms for GPU Systems",
+    "authors": "CC Chen, KS Khorassani, QG Anthony, A Shafi, H Subramoni, DK Panda",
+    "venue": "IPDPS 2022",
+    "year": 2022,
+    "url": null
+  },
+  {
+    "title": "Communication with Online Compression",
+    "authors": "Q Zhou, P Kousha, Q Anthony",
+    "venue": "ISC 2022",
+    "year": 2022,
+    "url": null
+  },
+  {
+    "title": "Hy-Fi: Hybrid Five-Dimensional Parallel DNN Training on High-Performance GPU Clusters",
+    "authors": "A Jain, A Shafi, Q Anthony, P Kousha, H Subramoni, DK Panda",
+    "venue": "ISC 2022",
+    "year": 2022,
+    "url": null
+  },
+  {
+    "title": "Accelerating MPI All-to-All Communication with Online Compression on Modern GPU Clusters",
+    "authors": "Q Zhou, P Kousha, Q Anthony, K Shafie Khorassani, A Shafi, et al.",
+    "venue": "ISC 2022",
+    "year": 2022,
+    "url": null
+  },
+  {
+    "title": "GPT-NeoX-20B: An Open-Source Autoregressive Language Model",
+    "authors": "S Black, S Biderman, E Hallahan, Q Anthony, L Gao, L Golding, H He, et al.",
+    "venue": "ACL Workshop on Challenges & Perspectives in Creating Large Language Models, 2022",
+    "year": 2022,
+    "url": "https://arxiv.org/abs/2204.06745"
+  },
+  {
+    "title": "Cross-Layer Visualization and Profiling of Network and I/O Communication for HPC Clusters",
+    "authors": "P Kousha, Q Anthony, H Subramoni, DK Panda",
+    "venue": "arXiv",
+    "year": 2021,
+    "url": "https://arxiv.org/abs/2109.08329"
+  },
+  {
+    "title": "Scaling Single-Image Super-Resolution Training on Modern HPC Clusters: Early Experiences",
+    "authors": "Q Anthony, L Xu, H Subramoni, DK Panda",
+    "venue": "IPDPS Workshops 2021",
+    "year": 2021,
+    "url": null
+  },
+  {
+    "title": "Adaptive and Hierarchical Large Message All-to-All Communication Algorithms for Large-Scale Dense GPU Systems",
+    "authors": "KS Khorassani, CH Chu, QG Anthony, H Subramoni, DK Panda",
+    "venue": "CCGrid 2021",
+    "year": 2021,
+    "url": null
+  },
+  {
+    "title": "Evaluating Multi-Level Checkpointing for Distributed Deep Neural Network Training",
+    "authors": "Q Anthony, D Dai",
+    "venue": "SC Workshops 2021",
+    "year": 2021,
+    "url": null
+  },
+  {
+    "title": "Accelerating GPU-Based Machine Learning in Python Using MPI Library: A Case Study with MVAPICH2-GDR",
+    "authors": "SM Ghazimirsaeed, Q Anthony, A Shafi, H Subramoni, DK Panda",
+    "venue": "MLHPC Workshop at SC 2020",
+    "year": 2020,
+    "url": null
+  },
+  {
+    "title": "GEMS: GPU-Enabled Memory-Aware Model-Parallelism System for Distributed DNN Training",
+    "authors": "A Jain, AA Awan, AM Aljuhani, JM Hashmi, QG Anthony, H Subramoni, et al.",
+    "venue": "SC 2020",
+    "year": 2020,
+    "url": null
+  },
+  {
+    "title": "Efficient Training of Semantic Image Segmentation on Summit Using Horovod and MVAPICH2-GDR",
+    "authors": "Q Anthony, AA Awan, A Jain, H Subramoni, DK Panda",
+    "venue": "IPDPS Workshops 2020",
+    "year": 2020,
+    "url": null
+  },
+  {
+    "title": "HyPar-Flow: Exploiting MPI and Keras for Scalable Hybrid-Parallel DNN Training Using TensorFlow",
+    "authors": "AA Awan, A Jain, Q Anthony, H Subramoni, DK Panda",
+    "venue": "arXiv",
+    "year": 2019,
+    "url": "https://arxiv.org/abs/1911.05146"
+  },
+  {
+    "title": "Performance Characterization of DNN Training Using TensorFlow and PyTorch on Modern Clusters",
+    "authors": "A Jain, AA Awan, Q Anthony, H Subramoni, DK Panda",
+    "venue": "CLUSTER 2019",
+    "year": 2019,
+    "url": null
+  }
+]

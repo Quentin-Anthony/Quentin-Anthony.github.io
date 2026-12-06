@@ -1,0 +1,166 @@
+[
+  {
+    "title": "ZAYA1",
+    "url": "https://arxiv.org/abs/2511.17127",
+    "year": "2025–26",
+    "note": "Mixture-of-experts models pretrained end to end on AMD MI300X GPUs and Pensando Pollara networking.",
+    "links": [
+      {
+        "label": "systems report (ISC 2026)",
+        "url": "https://arxiv.org/abs/2511.17127"
+      },
+      {
+        "label": "8B report",
+        "url": "https://arxiv.org/abs/2605.05365"
+      },
+      {
+        "label": "74B preview",
+        "url": "https://www.zyphra.com/post/zaya1-74b-preview"
+      },
+      {
+        "label": "weights",
+        "url": "https://huggingface.co/Zyphra/ZAYA1-8B"
+      }
+    ]
+  },
+  {
+    "title": "Covenant-72B",
+    "url": "https://arxiv.org/abs/2603.08163",
+    "year": "2026",
+    "note": "A 72B language model pretrained from scratch on 1.1T tokens by more than 20 permissionless peers communicating over the internet.",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2603.08163"
+      },
+      {
+        "label": "weights",
+        "url": "https://huggingface.co/1Covenant/Covenant-72B"
+      }
+    ]
+  },
+  {
+    "title": "ZYFA: FP8 FlashAttention on AMD CDNA4",
+    "url": "https://arxiv.org/abs/2611.07496",
+    "year": "2026",
+    "note": "FP8 and BF16 prefill attention kernels for the AMD MI355X.",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2611.07496"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Zyphra/zyfa"
+      }
+    ]
+  },
+  {
+    "title": "Zamba and Zamba2",
+    "url": "https://arxiv.org/abs/2411.15242",
+    "year": "2024",
+    "note": "Hybrid Mamba and attention language models at 1.2B, 2.7B, and 7B parameters.",
+    "links": [
+      {
+        "label": "Zamba",
+        "url": "https://arxiv.org/abs/2405.16712"
+      },
+      {
+        "label": "Zamba2",
+        "url": "https://arxiv.org/abs/2411.15242"
+      },
+      {
+        "label": "blog",
+        "url": "https://www.zyphra.com/post/zamba2-7b"
+      }
+    ]
+  },
+  {
+    "title": "BlackMamba",
+    "url": "https://arxiv.org/abs/2402.01771",
+    "year": "2024",
+    "note": "Mamba state-space blocks combined with mixture-of-experts MLPs, with open weights and code.",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2402.01771"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Zyphra/BlackMamba"
+      }
+    ]
+  },
+  {
+    "title": "The Case for Co-Designing Model Architectures with Hardware",
+    "url": "https://arxiv.org/abs/2401.14489",
+    "year": "2024",
+    "note": "Guidelines for choosing transformer dimensions so that their matrix multiplications run near peak GPU throughput (ICPP 2024).",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2401.14489"
+      }
+    ]
+  },
+  {
+    "title": "Tree Attention",
+    "url": "https://arxiv.org/abs/2408.04093",
+    "year": "2024",
+    "note": "Topology-aware decoding that computes long-context attention as a tree reduction across GPUs.",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2408.04093"
+      }
+    ]
+  },
+  {
+    "title": "GPT-NeoX-20B and Pythia",
+    "url": "https://arxiv.org/abs/2204.06745",
+    "year": "2022–23",
+    "note": "Open EleutherAI language models trained with the GPT-NeoX library.",
+    "links": [
+      {
+        "label": "GPT-NeoX-20B",
+        "url": "https://arxiv.org/abs/2204.06745"
+      },
+      {
+        "label": "Pythia",
+        "url": "https://arxiv.org/abs/2304.01373"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/EleutherAI/gpt-neox"
+      }
+    ]
+  },
+  {
+    "title": "RWKV",
+    "url": "https://arxiv.org/abs/2305.13048",
+    "year": "2023–24",
+    "note": "A recurrent language model architecture that trains in parallel like a transformer (EMNLP Findings 2023), and its successors Eagle and Finch.",
+    "links": [
+      {
+        "label": "RWKV",
+        "url": "https://arxiv.org/abs/2305.13048"
+      },
+      {
+        "label": "Eagle and Finch",
+        "url": "https://arxiv.org/abs/2404.05892"
+      }
+    ]
+  },
+  {
+    "title": "MCR-DL",
+    "url": "https://arxiv.org/abs/2303.08374",
+    "year": "2023",
+    "note": "A communication runtime that lets one training job mix communication backends per operation, built with the DeepSpeed team (IPDPS 2023).",
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2303.08374"
+      }
+    ]
+  }
+]

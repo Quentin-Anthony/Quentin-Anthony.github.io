@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: Papers
+permalink: /papers/
+description: Full list of papers by Quentin Anthony.
+---
+<h1>Papers</h1>
+<p class="muted">{{ papers.length }} papers, newest first. Titles link to arXiv where a preprint exists, and to a Google Scholar search otherwise. Citation counts are on <a href="https://scholar.google.com/citations?user=GDm6BIAAAAAJ">Google Scholar</a>.</p>
+
+{%- for group in papers | groupByYear %}
+<h2 class="year-heading">{{ group[0] }}</h2>
+<ul class="papers">
+  {%- for p in group[1] %}
+  <li>
+    <a class="title" href="{{ p.url or (p.title | scholarSearch) }}">{{ p.title }}</a>
+    <span class="authors">{{ p.authors | markMe | safe }}</span>
+    {%- if p.venue %}<span class="venue">{{ p.venue }}</span>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- endfor %}

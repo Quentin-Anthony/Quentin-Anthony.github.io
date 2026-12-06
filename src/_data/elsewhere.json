@@ -1,0 +1,138 @@
+{
+  "writing": [
+    {
+      "title": "Transformer Math 101",
+      "url": "https://blog.eleuther.ai/transformer-math/",
+      "where": "EleutherAI",
+      "year": "2023",
+      "note": "Compute, memory, and parallelism arithmetic for training transformers."
+    },
+    {
+      "title": "The Practitioner's Guide to the Maximal Update Parameterization",
+      "url": "https://blog.eleuther.ai/mutransfer/",
+      "where": "EleutherAI",
+      "year": "2024",
+      "note": "How to implement μP and transfer hyperparameters from small models to large ones. With Nolan Dey."
+    },
+    {
+      "title": "Training Transformers and Hybrid Models on AMD Instinct MI300X",
+      "url": "https://rocm.blogs.amd.com/ecosystems-and-partners/zyphra/README.html",
+      "where": "AMD ROCm blog",
+      "year": "2024",
+      "note": "Porting and tuning FlashAttention-2 and Mamba2 kernels for the MI300X."
+    },
+    {
+      "title": "Notes from the METR developer productivity study",
+      "url": "https://x.com/QuentinAnthon15/status/1943948791775998069",
+      "where": "X",
+      "year": "2025",
+      "note": "What I learned as one of the 16 developers in METR's randomized trial of AI coding tools."
+    }
+  ],
+  "code": [
+    {
+      "title": "GPT-NeoX",
+      "url": "https://github.com/EleutherAI/gpt-neox",
+      "note": "EleutherAI's library for training large autoregressive transformers on GPU clusters."
+    },
+    {
+      "title": "EleutherAI Cookbook",
+      "url": "https://github.com/EleutherAI/cookbook",
+      "note": "Calculators, benchmarks, and practical notes for training and running real models."
+    },
+    {
+      "title": "Zyphra Training Cookbook",
+      "url": "https://github.com/Zyphra/zcookbook",
+      "note": "Practical notes on training hybrid models at Zyphra."
+    },
+    {
+      "title": "torch-profiling-tutorial",
+      "url": "https://github.com/Quentin-Anthony/torch-profiling-tutorial",
+      "note": "Using nsys, rocprof, and the PyTorch profiler on a small transformer training loop to find bottlenecks."
+    },
+    {
+      "title": "nanoMPI",
+      "url": "https://github.com/Quentin-Anthony/nanoMPI",
+      "note": "A small MPI implementation for prototyping and learning."
+    },
+    {
+      "title": "nanoGPT-mup",
+      "url": "https://github.com/EleutherAI/nanoGPT-mup",
+      "note": "nanoGPT with μP, the companion code to the μP guide."
+    }
+  ],
+  "talks": [
+    {
+      "title": "Scale-Out: Network Architectures for Accelerating Distributed AI Workloads at Scale (panel)",
+      "url": "https://www.ai-infra-summit.com/speakers/quentin-anthony",
+      "where": "AI Infra Summit",
+      "year": "2026"
+    },
+    {
+      "title": "Measure a carpenter by hammer use and everything gets smacked",
+      "url": "https://devinterrupted.substack.com/p/measure-a-carpenter-by-hammer-use",
+      "where": "Dev Interrupted",
+      "year": "2026"
+    },
+    {
+      "title": "Building Production Inference for Trillion-Parameter Models on AMD Instinct MI355X",
+      "url": "https://www.youtube.com/watch?v=iWJQMcCq7KY",
+      "where": "AMD Developer Central",
+      "year": "2026"
+    },
+    {
+      "title": "How Zyphra went all-in on AMD + Why Devs feel faster with AI but are slower",
+      "url": "https://www.youtube.com/watch?v=-gE1cesJF9M",
+      "where": "Latent Space",
+      "year": "2025"
+    },
+    {
+      "title": "Unpacking METR's findings: Does AI slow developers down?",
+      "url": "https://getdx.com/podcast/metrs-ai-findings/",
+      "where": "Engineering Enablement",
+      "year": "2025"
+    },
+    {
+      "title": "How Zyphra is Cutting AI Training Costs with AMD GPUs",
+      "url": "https://beyondcuda.transistor.fm/episodes/how-zyphra-is-cutting-ai-training-costs-with-amd-gpus",
+      "where": "Beyond CUDA podcast",
+      "year": "2025"
+    },
+    {
+      "title": "Maximizing GPU Efficiency",
+      "url": "https://www.youtube.com/watch?v=9p9IS8wt0g0",
+      "where": "Beyond CUDA Summit",
+      "year": "2025"
+    },
+    {
+      "title": "Optimizing AI Models: Interview with Quentin Anthony of Zyphra",
+      "url": "https://www.youtube.com/watch?v=7ZQApILwNCE",
+      "where": "AMD Developer Central",
+      "year": "2024"
+    },
+    {
+      "title": "Training Zamba: A Hybrid Model Master Class",
+      "url": "https://www.cognitiverevolution.ai/training-zamba-a-hybrid-model-master-class-with-zyphras-quentin-anthony",
+      "where": "The Cognitive Revolution",
+      "year": "2024"
+    },
+    {
+      "title": "The Mathematics of Training LLMs",
+      "url": "https://www.latent.space/p/transformers-math",
+      "where": "Latent Space",
+      "year": "2023"
+    },
+    {
+      "title": "How we made Cerebras-GPT",
+      "url": "https://www.youtube.com/watch?v=QmmNgiFuIog",
+      "where": "Cerebras podcast, with Nolan Dey",
+      "year": "2023"
+    },
+    {
+      "title": "Scaling Single-Image Super-Resolution Training on Modern HPC Clusters",
+      "url": "https://www.youtube.com/watch?v=I6_W0zPqeZY",
+      "where": "SCADL 2021",
+      "year": "2021"
+    }
+  ]
+}
