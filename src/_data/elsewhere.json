@@ -13,12 +13,6 @@
       "year": "2026"
     },
     {
-      "title": "Expert Coupling in MoE Pretraining",
-      "url": "https://www.zyphra.com/our-work/expert-coupling-in-moe-pretraining",
-      "where": "Zyphra",
-      "year": "2026"
-    },
-    {
       "title": "ZAYA1-8B: Frontier Intelligence Density, Trained on AMD",
       "url": "https://www.zyphra.com/our-work/zaya1-8b",
       "where": "Zyphra",
@@ -49,21 +43,9 @@
       "year": "2024"
     },
     {
-      "title": "RLHF and RLAIF in GPT-NeoX",
-      "url": "https://blog.eleuther.ai/rlhf-and-rlaif-in-gpt-neox/",
-      "where": "EleutherAI",
-      "year": "2024"
-    },
-    {
       "title": "The Practitioner's Guide to the Maximal Update Parameterization",
       "url": "https://blog.eleuther.ai/mutransfer/",
       "where": "EleutherAI",
-      "year": "2024"
-    },
-    {
-      "title": "Zamba2-mini (1.2B)",
-      "url": "https://www.zyphra.com/our-work/zamba2-mini",
-      "where": "Zyphra",
       "year": "2024"
     },
     {
@@ -73,32 +55,8 @@
       "year": "2024"
     },
     {
-      "title": "Tree Attention: Topology-Aware Decoding for Long-Context Attention on GPU Clusters",
-      "url": "https://www.zyphra.com/our-work/tree-attention-topology-aware-decoding-for-long-context-attention-on-gpu-clusters",
-      "where": "Zyphra",
-      "year": "2024"
-    },
-    {
-      "title": "Zamba2-small (2.7B)",
-      "url": "https://www.zyphra.com/our-work/zamba2-small",
-      "where": "Zyphra",
-      "year": "2024"
-    },
-    {
-      "title": "Zyda",
-      "url": "https://www.zyphra.com/our-work/zyda",
-      "where": "Zyphra",
-      "year": "2024"
-    },
-    {
       "title": "Toward Conversational Agents with Context and Time Sensitive Long-Term Memory",
       "url": "https://www.zyphra.com/our-work/toward-conversational-agents-with-context-and-time-sensitive-long-term-memory",
-      "where": "Zyphra",
-      "year": "2024"
-    },
-    {
-      "title": "Zamba",
-      "url": "https://www.zyphra.com/our-work/zamba",
       "where": "Zyphra",
       "year": "2024"
     },

@@ -8,7 +8,7 @@ Source for [quentin-anthony.github.io](https://quentin-anthony.github.io). [Elev
 | --- | --- |
 | `src/_data/site.json` | Name, profile links, the Google Scholar link, and the site URL |
 | `src/_data/selected.json` | "Selected work" on the home page |
-| `src/_data/elsewhere.json` | "Writing", "Code", "Talks", and "Podcasts and interviews" on the home page |
+| `src/_data/elsewhere.json` | "Technical Writing", "Code", "Talks", and "Podcasts and interviews" on the home page |
 | `src/index.njk` | Home page layout and the one-line description |
 | `src/blog/<slug>/index.md` | One blog post, with its images in the same folder |
 | `src/blog/index.njk` | The `/blog/` page, which lists posts or shows "Coming soon." |
