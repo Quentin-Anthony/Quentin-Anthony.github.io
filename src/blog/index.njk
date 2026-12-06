@@ -7,15 +7,12 @@ eleventyExcludeFromCollections: true
 ---
 <h1>Blog</h1>
 {%- if collections.posts.length %}
-<ul class="posts">
+<ul>
   {%- for post in collections.posts %}
-  <li>
-    <time datetime="{{ post.date | isoDate }}">{{ post.date | isoDate }}</time>
-    <span><a href="{{ post.url }}">{{ post.data.title }}</a>{% if post.data.draft %} <span class="draft">draft</span>{% endif %}</span>
-  </li>
+  <li>{{ post.date | isoDate }} <a href="{{ post.url }}">{{ post.data.title }}</a>{% if post.data.draft %} (draft){% endif %}</li>
   {%- endfor %}
 </ul>
 {%- else %}
-<p class="muted">Coming soon.</p>
+<p>Coming soon.</p>
 {%- endif %}
-<p class="muted"><a href="/feed.xml">RSS</a></p>
+<p><a href="/feed.xml">RSS</a></p>

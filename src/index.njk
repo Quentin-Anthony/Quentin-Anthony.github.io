@@ -2,87 +2,64 @@
 layout: base.njk
 ---
 <header class="intro">
-  <img class="headshot" src="{{ site.headshot }}" width="88" height="88" alt="Quentin Anthony">
-  <div>
-    <h1>{{ site.name }}</h1>
-    <p class="role">
-      {%- for a in site.affiliations %}<span>{{ a.role }}, {{ a.org }}</span>{% endfor -%}
-    </p>
-  </div>
+  <img class="headshot" src="{{ site.headshot }}" width="150" height="150" alt="Quentin Anthony">
+  <h1>{{ site.name }}</h1>
 </header>
 
-<section class="bio">
-  <p>I work on distributed training, GPU kernels, and model architecture for large language models.</p>
-</section>
+<p>I work on distributed training, GPU kernels, and model architecture for large language models.</p>
 
-<nav class="links" aria-label="Profiles">
+<p class="links">
   {%- for l in site.links %}
-  <a href="{{ l.url }}">{{ l.label }}</a>
+  <a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %} ·{% endif %}
   {%- endfor %}
-</nav>
+</p>
 
-<section id="blog">
-  <h2>Blog <a class="more" href="/blog/">All posts →</a></h2>
-  {%- if collections.posts.length %}
-  <ul class="posts">
-    {%- for post in collections.posts %}
-    <li>
-      <time datetime="{{ post.date | isoDate }}">{{ post.date | isoDate }}</time>
-      <span><a href="{{ post.url }}">{{ post.data.title }}</a>{% if post.data.draft %} <span class="draft">draft</span>{% endif %}</span>
-    </li>
-    {%- endfor %}
-  </ul>
-  {%- else %}
-  <p class="muted">Coming soon.</p>
-  {%- endif %}
-</section>
+<h2><a href="/blog/">Blog</a></h2>
+{%- if collections.posts.length %}
+<ul>
+  {%- for post in collections.posts %}
+  <li>{{ post.date | isoDate }} <a href="{{ post.url }}">{{ post.data.title }}</a>{% if post.data.draft %} (draft){% endif %}</li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p>Coming soon.</p>
+{%- endif %}
 
-<section id="work">
-  <h2>Selected work <a class="more" href="/papers/">All papers →</a></h2>
-  <ul class="items">
-    {%- for w in selected %}
-    <li>
-      <a class="title" href="{{ w.url }}">{{ w.title }}</a> <span class="year">{{ w.year }}</span>
-      <span class="desc">{{ w.note }}</span>
-      {%- if w.links.length > 1 %}
-      <span class="sublinks">{% for l in w.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>
-      {%- elif w.links.length == 1 and w.links[0].url != w.url %}
-      <span class="sublinks"><a href="{{ w.links[0].url }}">{{ w.links[0].label }}</a></span>
-      {%- endif %}
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
+<h2>Selected work</h2>
+<ul>
+  {%- for w in selected %}
+  <li>
+    <a href="{{ w.url }}">{{ w.title }}</a>, {{ w.year }}. {{ w.note }}
+    {%- if w.links.length %} <span class="sub">({% for l in w.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %})</span>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+<p><a href="{{ site.scholar }}">All papers (Google Scholar)</a></p>
 
-<section id="writing">
-  <h2>Writing elsewhere</h2>
-  <ul class="items">
-    {%- for w in elsewhere.writing %}
-    <li>
-      <a class="title" href="{{ w.url }}">{{ w.title }}</a> <span class="year">{{ w.where }}, {{ w.year }}</span>
-      <span class="desc">{{ w.note }}</span>
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
+<h2>Writing</h2>
+<ul>
+  {%- for w in elsewhere.writing %}
+  <li><a href="{{ w.url }}">{{ w.title }}</a> <span class="sub">{{ w.where }}, {{ w.year }}</span></li>
+  {%- endfor %}
+</ul>
 
-<section id="code">
-  <h2>Code</h2>
-  <ul class="items">
-    {%- for c in elsewhere.code %}
-    <li>
-      <a class="title" href="{{ c.url }}">{{ c.title }}</a>
-      <span class="desc">{{ c.note }}</span>
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
+<h2>Code</h2>
+<ul>
+  {%- for c in elsewhere.code %}
+  <li><a href="{{ c.url }}">{{ c.title }}</a> <span class="sub">{{ c.note }}</span></li>
+  {%- endfor %}
+</ul>
 
-<section id="talks">
-  <h2>Talks and podcasts</h2>
-  <ul class="compact">
-    {%- for t in elsewhere.talks %}
-    <li><span class="year">{{ t.year }}</span> <a href="{{ t.url }}">{{ t.title }}</a> <span class="where">{{ t.where }}</span></li>
-    {%- endfor %}
-  </ul>
-</section>
+<h2>Talks</h2>
+<ul>
+  {%- for t in elsewhere.talks %}
+  <li><a href="{{ t.url }}">{{ t.title }}</a>{% for p in t.parts %} (<a href="{{ p.url }}">{{ p.label }}</a>){% endfor %} <span class="sub">{{ t.where }}, {{ t.year }}</span></li>
+  {%- endfor %}
+</ul>
+
+<h2>Podcasts and interviews</h2>
+<ul>
+  {%- for t in elsewhere.podcasts %}
+  <li><a href="{{ t.url }}">{{ t.title }}</a> <span class="sub">{{ t.where }}, {{ t.year }}</span></li>
+  {%- endfor %}
+</ul>

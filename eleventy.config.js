@@ -90,22 +90,6 @@ export default function (eleventyConfig) {
     const words = String(html).replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
     return Math.max(1, Math.round(words / 230)) + " min read";
   });
-  // Renders an author string with the site owner's name wrapped in <span class="me">.
-  eleventyConfig.addFilter("markMe", (authors) =>
-    String(authors).replace(/\b(Q\.?\s?G?\.?\s?Anthony|Quentin Anthony)\b/g, '<span class="me">$1</span>')
-  );
-  eleventyConfig.addFilter("scholarSearch", (title) =>
-    "https://scholar.google.com/scholar?q=" + encodeURIComponent('"' + title + '"')
-  );
-  eleventyConfig.addFilter("groupByYear", (items) => {
-    const groups = new Map();
-    for (const item of items) {
-      if (!groups.has(item.year)) groups.set(item.year, []);
-      groups.get(item.year).push(item);
-    }
-    return [...groups.entries()].sort((a, b) => b[0] - a[0]);
-  });
-
   return {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
     // Markdown is not run through Nunjucks, so `{{` and `{%` in code and LaTeX stay literal.

@@ -33,21 +33,5 @@
       "url": "/feed.xml"
     }
   ],
-  "affiliations": [
-    {
-      "role": "CTO",
-      "org": "Zyphra",
-      "url": "https://www.zyphra.com"
-    },
-    {
-      "role": "Head of HPC",
-      "org": "EleutherAI",
-      "url": "https://www.eleuther.ai"
-    },
-    {
-      "role": "PhD student",
-      "org": "Ohio State NOWLAB",
-      "url": "https://nowlab.cse.ohio-state.edu"
-    }
-  ]
+  "scholar": "https://scholar.google.com/citations?user=GDm6BIAAAAAJ"
 }

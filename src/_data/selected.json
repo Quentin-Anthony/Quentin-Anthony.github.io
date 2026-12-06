@@ -3,10 +3,10 @@
     "title": "ZAYA1",
     "url": "https://arxiv.org/abs/2511.17127",
     "year": "2025–26",
-    "note": "Mixture-of-experts models pretrained end to end on AMD MI300X GPUs and Pensando Pollara networking.",
+    "note": "MoE models trained end to end on AMD.",
     "links": [
       {
-        "label": "systems report (ISC 2026)",
+        "label": "systems report",
         "url": "https://arxiv.org/abs/2511.17127"
       },
       {
@@ -15,7 +15,7 @@
       },
       {
         "label": "74B preview",
-        "url": "https://www.zyphra.com/post/zaya1-74b-preview"
+        "url": "https://www.zyphra.com/our-work/zaya1-74b-preview"
       },
       {
         "label": "weights",
@@ -27,7 +27,7 @@
     "title": "Covenant-72B",
     "url": "https://arxiv.org/abs/2603.08163",
     "year": "2026",
-    "note": "A 72B language model pretrained from scratch on 1.1T tokens by more than 20 permissionless peers communicating over the internet.",
+    "note": "72B model pretrained by permissionless peers over the internet.",
     "links": [
       {
         "label": "paper",
@@ -40,10 +40,10 @@
     ]
   },
   {
-    "title": "ZYFA: FP8 FlashAttention on AMD CDNA4",
+    "title": "ZYFA",
     "url": "https://arxiv.org/abs/2611.07496",
     "year": "2026",
-    "note": "FP8 and BF16 prefill attention kernels for the AMD MI355X.",
+    "note": "FP8 FlashAttention for the AMD MI355X.",
     "links": [
       {
         "label": "paper",
@@ -59,7 +59,7 @@
     "title": "Zamba and Zamba2",
     "url": "https://arxiv.org/abs/2411.15242",
     "year": "2024",
-    "note": "Hybrid Mamba and attention language models at 1.2B, 2.7B, and 7B parameters.",
+    "note": "Hybrid Mamba and attention models, 1.2B to 7B.",
     "links": [
       {
         "label": "Zamba",
@@ -68,10 +68,6 @@
       {
         "label": "Zamba2",
         "url": "https://arxiv.org/abs/2411.15242"
-      },
-      {
-        "label": "blog",
-        "url": "https://www.zyphra.com/post/zamba2-7b"
       }
     ]
   },
@@ -79,7 +75,7 @@
     "title": "BlackMamba",
     "url": "https://arxiv.org/abs/2402.01771",
     "year": "2024",
-    "note": "Mamba state-space blocks combined with mixture-of-experts MLPs, with open weights and code.",
+    "note": "Mamba with mixture of experts.",
     "links": [
       {
         "label": "paper",
@@ -95,31 +91,21 @@
     "title": "The Case for Co-Designing Model Architectures with Hardware",
     "url": "https://arxiv.org/abs/2401.14489",
     "year": "2024",
-    "note": "Guidelines for choosing transformer dimensions so that their matrix multiplications run near peak GPU throughput (ICPP 2024).",
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://arxiv.org/abs/2401.14489"
-      }
-    ]
+    "note": "Picking transformer shapes that run fast on GPUs.",
+    "links": []
   },
   {
     "title": "Tree Attention",
     "url": "https://arxiv.org/abs/2408.04093",
     "year": "2024",
-    "note": "Topology-aware decoding that computes long-context attention as a tree reduction across GPUs.",
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://arxiv.org/abs/2408.04093"
-      }
-    ]
+    "note": "Long-context decoding as a tree reduction across GPUs.",
+    "links": []
   },
   {
     "title": "GPT-NeoX-20B and Pythia",
     "url": "https://arxiv.org/abs/2204.06745",
     "year": "2022–23",
-    "note": "Open EleutherAI language models trained with the GPT-NeoX library.",
+    "note": "Open EleutherAI models trained with GPT-NeoX.",
     "links": [
       {
         "label": "GPT-NeoX-20B",
@@ -139,7 +125,7 @@
     "title": "RWKV",
     "url": "https://arxiv.org/abs/2305.13048",
     "year": "2023–24",
-    "note": "A recurrent language model architecture that trains in parallel like a transformer (EMNLP Findings 2023), and its successors Eagle and Finch.",
+    "note": "RNNs that train in parallel like transformers.",
     "links": [
       {
         "label": "RWKV",
@@ -155,12 +141,7 @@
     "title": "MCR-DL",
     "url": "https://arxiv.org/abs/2303.08374",
     "year": "2023",
-    "note": "A communication runtime that lets one training job mix communication backends per operation, built with the DeepSpeed team (IPDPS 2023).",
-    "links": [
-      {
-        "label": "paper",
-        "url": "https://arxiv.org/abs/2303.08374"
-      }
-    ]
+    "note": "Mix-and-match communication backends for deep learning.",
+    "links": []
   }
 ]

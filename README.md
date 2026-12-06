@@ -6,11 +6,10 @@ Source for [quentin-anthony.github.io](https://quentin-anthony.github.io). [Elev
 
 | Path | Contents |
 | --- | --- |
-| `src/_data/site.json` | Name, role, profile links, and the site URL |
+| `src/_data/site.json` | Name, profile links, the Google Scholar link, and the site URL |
 | `src/_data/selected.json` | "Selected work" on the home page |
-| `src/_data/elsewhere.json` | "Writing elsewhere", "Code", and "Talks and podcasts" on the home page |
-| `src/_data/papers.json` | The full list on `/papers/`, grouped by year |
-| `src/index.njk` | Home page layout and the two bio paragraphs |
+| `src/_data/elsewhere.json` | "Writing", "Code", "Talks", and "Podcasts and interviews" on the home page |
+| `src/index.njk` | Home page layout and the one-line description |
 | `src/blog/<slug>/index.md` | One blog post, with its images in the same folder |
 | `src/blog/index.njk` | The `/blog/` page, which lists posts or shows "Coming soon." |
 | `post-template/` | A sample post that uses every supported element. It sits outside `src/`, so it is never published. |
@@ -39,9 +38,9 @@ The template shows every element in use. In short:
 - Code: fenced blocks with a language, for example ` ```python `.
 - Headings: `##` and `###` headings get anchor links automatically.
 
-## Updating papers, talks, and links
+## Updating work, talks, and links
 
-Edit the JSON files in `src/_data/`. Each paper needs `title`, `authors`, `venue`, and `year`. Set `url` to the arXiv page when one exists. When `url` is `null`, the title links to a Google Scholar search for the exact title.
+Edit the JSON files in `src/_data/`. Entries appear in the order they are listed. "All papers" links to Google Scholar.
 
 ## Commands
 
@@ -54,4 +53,4 @@ Edit the JSON files in `src/_data/`. Each paper needs `title`, `authors`, `venue
 
 ## Redirects
 
-`/publications/` redirects to `/papers/`, and `/cv/` redirects to the home page, so links to the old al-folio pages keep working. Add entries to the list in `src/redirects.njk` for other moved pages.
+`/publications/` and `/papers/` redirect to Google Scholar, and `/cv/` redirects to the home page, so links to the old al-folio pages keep working. Add entries to the list in `src/redirects.njk` for other moved pages.
