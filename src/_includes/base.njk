@@ -32,10 +32,6 @@
       {%- set inBlog = page.url.startsWith("/blog/") %}
       <a href="/"{% if page.url == "/" %} class="active"{% endif %}>Home</a>
       <a href="/blog/"{% if inBlog %} class="active"{% endif %}>Blog</a>
-      <a href="/#papers">Papers</a>
-      <a href="/#writing">Writing</a>
-      <a href="/#code">Code</a>
-      <a href="/#talks">Talks</a>
     </nav>
   </header>
   <main>

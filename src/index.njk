@@ -18,7 +18,7 @@ layout: base.njk
 {%- if collections.posts.length %}
 <ul>
   {%- for post in collections.posts %}
-  <li>{{ post.date | isoDate }} <a href="{{ post.url }}">{{ post.data.title }}</a>{% if post.data.draft %} (draft){% endif %}</li>
+  <li><a href="{{ post.url }}">{{ post.data.title }}</a>{% if post.data.draft %} (draft){% endif %}</li>
   {%- endfor %}
 </ul>
 {%- else %}
@@ -63,3 +63,43 @@ layout: base.njk
   <li><a href="{{ t.url }}">{{ t.title }}</a> <span class="sub">{{ t.where }}, {{ t.year }}</span></li>
   {%- endfor %}
 </ul>
+
+<aside class="toc" id="toc">
+  <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="toc-list">Contents</button>
+  <nav id="toc-list" aria-label="Sections on this page">
+    <a href="#blog">Blog</a>
+    <a href="#papers">Papers</a>
+    <a href="#writing">Writing</a>
+    <a href="#code">Code</a>
+    <a href="#talks">Talks</a>
+    <a href="#podcasts">Podcasts</a>
+  </nav>
+</aside>
+<script>
+  // Side table of contents. On wide screens it stays in the left margin and marks
+  // the section being read. On narrow screens it is a button in the corner.
+  (function () {
+    var toc = document.getElementById("toc"), btn = toc.querySelector(".toc-toggle");
+    var links = [].slice.call(toc.querySelectorAll("nav a"));
+    var heads = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+    function close() { toc.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); }
+    btn.addEventListener("click", function () {
+      var open = toc.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    links.forEach(function (a) { a.addEventListener("click", close); });
+    document.addEventListener("click", function (e) { if (!toc.contains(e.target)) close(); });
+    var pending = false;
+    function update() {
+      pending = false;
+      var y = window.innerHeight * 0.3, cur = -1;
+      heads.forEach(function (h, i) { if (h.getBoundingClientRect().top < y) cur = i; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) cur = heads.length - 1;
+      links.forEach(function (a, i) { a.classList.toggle("current", i === cur); });
+      toc.classList.toggle("shown", heads[0].getBoundingClientRect().top < window.innerHeight * 0.3);
+    }
+    window.addEventListener("scroll", function () { if (!pending) { pending = true; requestAnimationFrame(update); } }, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  })();
+</script>

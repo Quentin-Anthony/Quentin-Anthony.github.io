@@ -114,7 +114,6 @@ pre { background: var(--code-bg); padding: 0.8rem 1rem; overflow-x: auto; line-h
 
 @media (max-width: 34rem) {
   .headshot { width: 110px; height: 110px; }
-  .site-header nav { justify-content: space-between; gap: 0.2rem 0.7rem; font-size: 0.94rem; }
   /* Diagrams keep readable labels on phones and scroll sideways instead of shrinking. */
   figure:has(svg.diagram) { overflow-x: auto; }
   svg.fig.diagram { min-width: 520px; }
@@ -157,3 +156,30 @@ figure.reveal:hover .reveal-answer, figure.reveal:focus .reveal-answer, figure.r
 
 /* Advice-as-gradients animation (drawn on a canvas; see grad-anim.js in the post folder). */
 .grad-fig canvas { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+
+/* Blog index, modeled on rush-nlp.com/blog: titles only, separated by rules */
+.blog-title { margin-bottom: 1rem; }
+.post-preview { border-top: 1px solid var(--rule); padding: 1.1rem 0 1.2rem; }
+.post-preview h2 { font-size: 1.35rem; font-weight: 400; line-height: 1.3; margin: 0; }
+.post-preview h2 a { color: var(--link); }
+
+/* Home page table of contents. Narrow screens: a button in the corner. */
+.toc { position: fixed; right: 1rem; bottom: 1rem; z-index: 20; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+.toc.shown, .toc.open { opacity: 1; pointer-events: auto; }
+.toc-toggle { font: inherit; font-size: 0.9rem; color: var(--fg); background: var(--bg); border: 1px solid var(--rule); padding: 0.35rem 0.8rem; cursor: pointer; }
+.toc nav { display: none; }
+.toc.open nav { display: flex; flex-direction: column; position: absolute; right: 0; bottom: calc(100% + 0.4rem); min-width: 8rem; padding: 0.5rem 0.9rem; background: var(--bg); border: 1px solid var(--rule); }
+.toc nav a { color: var(--sub); padding: 0.2rem 0; }
+.toc nav a:hover { color: var(--fg); text-decoration: none; }
+.toc nav a.current { color: var(--fg); }
+@media (max-width: 1119px) {
+  body:has(.toc) { padding-bottom: 4.5rem; }
+}
+/* Wide screens: a fixed column in the left margin, with the current section marked. */
+@media (min-width: 1120px) {
+  .toc { opacity: 1; pointer-events: auto; right: auto; bottom: auto; top: 6rem; left: calc(50% - 22rem - 9.5rem); width: 7.5rem; }
+  .toc-toggle { display: none; }
+  .toc nav, .toc.open nav { display: flex; flex-direction: column; position: static; min-width: 0; padding: 0; background: none; border: 0; }
+  .toc nav a { padding: 0.15rem 0 0.15rem 0.75rem; border-left: 2px solid var(--rule); }
+  .toc nav a.current { border-left-color: var(--link); }
+}
