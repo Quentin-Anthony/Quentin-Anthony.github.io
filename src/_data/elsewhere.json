@@ -1,20 +1,8 @@
 {
   "writing": [
     {
-      "title": "ZYFA: Fast and Accurate FP8 Attention on AMD MI355X",
-      "url": "https://www.zyphra.com/our-work/zyfa",
-      "where": "Zyphra",
-      "year": "2026"
-    },
-    {
       "title": "Zyphra Inference Wave 2: Faster MoE and Long-Context Serving on MI355X",
       "url": "https://www.zyphra.com/our-work/zyphra-inference-wave2",
-      "where": "Zyphra",
-      "year": "2026"
-    },
-    {
-      "title": "ZAYA1-8B: Frontier Intelligence Density, Trained on AMD",
-      "url": "https://www.zyphra.com/our-work/zaya1-8b",
       "where": "Zyphra",
       "year": "2026"
     },
@@ -46,13 +34,25 @@
       "title": "The Practitioner's Guide to the Maximal Update Parameterization",
       "url": "https://blog.eleuther.ai/mutransfer/",
       "where": "EleutherAI",
-      "year": "2024"
+      "year": "2024",
+      "links": [
+        {
+          "label": "code",
+          "url": "https://github.com/EleutherAI/nanoGPT-mup"
+        }
+      ]
     },
     {
       "title": "The Zyphra Training Cookbook",
       "url": "https://www.zyphra.com/our-work/the-zyphra-training-cookbook",
       "where": "Zyphra",
-      "year": "2024"
+      "year": "2024",
+      "links": [
+        {
+          "label": "code",
+          "url": "https://github.com/Zyphra/zcookbook"
+        }
+      ]
     },
     {
       "title": "Toward Conversational Agents with Context and Time Sensitive Long-Term Memory",
@@ -79,11 +79,6 @@
       "note": "Practical notes and utilities for training."
     },
     {
-      "title": "Zyphra Training Cookbook",
-      "url": "https://github.com/Zyphra/zcookbook",
-      "note": "Companion repo to the cookbook post."
-    },
-    {
       "title": "torch-profiling-tutorial",
       "url": "https://github.com/Quentin-Anthony/torch-profiling-tutorial",
       "note": "Profiling PyTorch training."
@@ -92,11 +87,6 @@
       "title": "nanoMPI",
       "url": "https://github.com/Quentin-Anthony/nanoMPI",
       "note": "Minimal MPI for learning."
-    },
-    {
-      "title": "nanoGPT-mup",
-      "url": "https://github.com/EleutherAI/nanoGPT-mup",
-      "note": "nanoGPT with μP."
     }
   ],
   "talks": [

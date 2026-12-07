@@ -42,7 +42,7 @@ layout: base.njk
 <h2 id="writing">Technical Writing</h2>
 <ul>
   {%- for w in elsewhere.writing %}
-  <li><a href="{{ w.url }}">{{ w.title }}</a> <span class="sub">{{ w.where }}, {{ w.year }}</span></li>
+  <li><a href="{{ w.url }}">{{ w.title }}</a>{% if w.links.length %} <span class="sub">({% for l in w.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %})</span>{% endif %} <span class="sub">{{ w.where }}, {{ w.year }}</span></li>
   {%- endfor %}
 </ul>
 
@@ -52,6 +52,7 @@ layout: base.njk
   <li><a href="{{ c.url }}">{{ c.title }}</a> <span class="sub">{{ c.note }}</span></li>
   {%- endfor %}
 </ul>
+<p><a href="{{ site.github }}">All code (GitHub)</a></p>
 
 <h2 id="talks">Talks</h2>
 <ul>

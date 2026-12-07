@@ -64,20 +64,22 @@ class Doodle:
     def dot(self, cx, cy, r, color):
         self.ellipse(cx, cy, r, r, color, 1, color, n=12)
 
-    def text(self, x, y, s, size=12, color=INK, anchor="start"):
-        self.parts.append(f'<text x="{x}" y="{y}" font-family="{FONT}" font-size="{size}" '
+    def text(self, x, y, s, size=12, color=INK, anchor="start", bold=False):
+        weight = ' font-weight="bold"' if bold else ""
+        self.parts.append(f'<text x="{x}" y="{y}" font-family="{FONT}" font-size="{size}"{weight} '
                           f'fill="{color}" text-anchor="{anchor}">{s}</text>')
 
-    def snake(self, x1, x2, y, amp, periods, color, head_fill, eye):
+    def snake(self, x1, x2, y, amp, periods, color, head_fill, eye, w=5, head=1.0):
         pts = [(x1 + (x2 - x1) * i / 40, y + amp * math.sin(2 * math.pi * periods * i / 40) + self.j(0.8))
                for i in range(41)]
-        self._poly(pts, color, 5)
-        hx, hy = x2 + 5, pts[-1][1]
-        self.line(hx + 6, hy, hx + 12, hy, RED, 1.5, amp=0)
-        self.line(hx + 12, hy, hx + 15, hy - 3, RED, 1.5, amp=0)
-        self.line(hx + 12, hy, hx + 15, hy + 3, RED, 1.5, amp=0)
-        self.ellipse(hx, hy, 7, 5, color, 1.5, head_fill, n=16)
-        self.dot(hx + 2, hy - 1.5, 1.3, eye)
+        self._poly(pts, color, w)
+        hx, hy = x2 + 5 * head, pts[-1][1]
+        self.line(hx + 6 * head, hy, hx + 12 * head, hy, RED, 1.5, amp=0)
+        self.line(hx + 12 * head, hy, hx + 15 * head, hy - 3 * head, RED, 1.5, amp=0)
+        self.line(hx + 12 * head, hy, hx + 15 * head, hy + 3 * head, RED, 1.5, amp=0)
+        self.ellipse(hx, hy, 7 * head, 5 * head, color, 1.5, head_fill, n=16)
+        self.dot(hx + 2 * head, hy - 1.5 * head, 1.3 * head, eye)
+        return pts
 
     def svg(self, label):
         body = "\n".join(self.parts)
@@ -115,27 +117,32 @@ def covenant():
 
 def zyfa():
     d = Doodle(3)
-    s, x0, y0 = 12, 12, 14
-    for r in range(4):
-        for c in range(4):
-            if c <= r:
-                fill = RED if (r, c) == (2, 1) else "none"
-                d.rect(x0 + c * s, y0 + r * s, s, s, RED if fill != "none" else INK, 1.6, fill)
+    n, sz, x0, y0 = 5, 11, 7, 11
+    for r in range(n):
+        for c in range(r + 1):
+            if r == 3:
+                d.rect(x0 + c * sz, y0 + r * sz, sz, sz, RED, 1.6, RED)
             else:
-                d.rect(x0 + c * s, y0 + r * s, s, s, GRAY, 1, "none")
-    d._poly([(90, 6), (76, 36), (88, 36), (80, 62), (104, 26), (91, 26), (100, 6)], INK, 1.8, fill=YELLOW, close=True)
-    d.text(90, 76, "fp8", 13, RED, "middle")
-    return d.svg("A causal grid of attention tiles next to a lightning bolt")
+                d.rect(x0 + c * sz, y0 + r * sz, sz, sz, INK, 1.6)
+    d._poly([(x0 + 5 * sz + 3, y0 + 3 * sz + 5.5), (x0 + 5 * sz + 9, y0 + 3 * sz + 5.5)], RED, 2)
+    d._poly([(x0 + 5 * sz + 6, y0 + 3 * sz + 2.5), (x0 + 5 * sz + 9, y0 + 3 * sz + 5.5), (x0 + 5 * sz + 6, y0 + 3 * sz + 8.5)], RED, 2)
+    d._poly([(94, 3), (74, 33), (87, 33), (77, 58), (108, 24), (94, 24), (106, 3)], INK, 2, fill=YELLOW, close=True)
+    d.text(92, 76, "FP8", 17, RED, "middle", bold=True)
+    return d.svg("A causal grid of attention tiles with one row in red, next to a lightning bolt and FP8")
 
 
 def zamba():
     d = Doodle(4)
-    d.snake(8, 86, 56, 8, 2, GREEN, GREEN, INK)
-    d.rect(42, 6, 34, 17, BLUE)
-    d.text(59, 19, "attn", 11, BLUE, "middle")
-    d.arrow(50, 24, 30, 45, BLUE, 1.6, "3 3")
-    d.arrow(68, 24, 72, 45, BLUE, 1.6, "3 3")
-    return d.svg("A green snake with one shared attention block feeding into it twice")
+    body = d.snake(6, 92, 60, 9, 1.75, GREEN, GREEN, INK, w=7, head=1.25)
+    for i in range(3, 38, 6):
+        x, y = body[i]
+        d.dot(x, y, 1.4, "#0c5f0c")
+    d.rect(36, 4, 46, 21, BLUE, 2.2)
+    d.text(59, 19, "attn", 14, BLUE, "middle", bold=True)
+    for i, sx in [(6, 44), (19, 59), (32, 74)]:
+        x, y = body[i]
+        d.arrow(sx, 26, x, y - 7, BLUE, 1.8, "3 3", head=5)
+    return d.svg("A big green snake with one shared attention block feeding into it in three places")
 
 
 def blackmamba():
@@ -186,13 +193,28 @@ def tree_attention():
 
 def neox_pythia():
     d = Doodle(8)
-    for i, h in enumerate([6, 10, 15, 21, 28, 36]):
-        x = 6 + i * 13
-        d.rect(x, 70 - h, 9, h, BLUE, 1.6)
-    d.rect(94, 16, 16, 54, RED, 2, RED)
-    d.text(82, 13, "20B", 13, RED, "middle")
-    d.line(2, 71, 116, 71, INK, 1.6, amp=0.6)
-    return d.svg("A row of small blue model bars and one tall red 20B bar")
+    base = 72
+
+    def column(x, shaft, h, color, fill="none"):
+        cap = shaft + 5
+        d.rect(x - (cap - shaft) / 2, base - h, cap, 4, color, 1.6, fill)
+        d.rect(x, base - h + 4, shaft, h - 8, color, 1.6, fill)
+        d.rect(x - (cap - shaft) / 2, base - 4, cap, 4, color, 1.6, fill)
+        if fill == "none":
+            for k in range(1, 3 if shaft < 10 else 4):
+                fx = x + shaft * k / (3 if shaft < 10 else 4)
+                d.line(fx, base - h + 6, fx, base - 6, color, 1, amp=0.4)
+
+    for i, h in enumerate([14, 20, 27, 35, 44]):
+        column(8 + i * 15, 7, h, BLUE)
+    column(92, 14, 64, RED)
+    for k in range(1, 4):
+        d.line(92 + 14 * k / 4, base - 58, 92 + 14 * k / 4, base - 6, "#ffffff", 1, amp=0.4)
+    d.rect(88, base - 64, 22, 4, RED, 1.6, RED)
+    d.rect(88, base - 4, 22, 4, RED, 1.6, RED)
+    d.text(68, 17, "20B", 15, RED, "middle", bold=True)
+    d.line(2, base + 1, 118, base + 1, INK, 1.8, amp=0.6)
+    return d.svg("Greek columns of increasing height, ending in a tall red column labeled 20B")
 
 
 def rwkv():
