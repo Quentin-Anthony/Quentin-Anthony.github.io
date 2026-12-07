@@ -196,13 +196,6 @@ figure.reveal:hover .reveal-answer, figure.reveal:focus .reveal-answer, figure.r
   .doodle img { width: 84px; height: 56px; }
 }
 
-/* Featured writing: the same doodle rows as Selected papers, a little smaller */
-.featured { margin-bottom: 0.6rem; }
-.featured .doodle img { width: 84px; height: 56px; }
-
-/* Code: GitHub star counts, filled in at build time */
-.stars { color: var(--sub); font-size: 0.9em; white-space: nowrap; }
-
 /* Talks and podcasts: a hand-drawn icon for the type instead of a bullet */
 .appearances { list-style: none; padding-left: 0; }
 .appearances li { display: flex; gap: 0.55rem; align-items: flex-start; position: relative; }

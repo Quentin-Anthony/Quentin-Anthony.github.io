@@ -40,8 +40,7 @@
           "label": "code",
           "url": "https://github.com/EleutherAI/nanoGPT-mup"
         }
-      ],
-      "doodle": "/assets/doodles/mup.svg"
+      ]
     },
     {
       "title": "The Zyphra Training Cookbook",
@@ -53,8 +52,7 @@
           "label": "code",
           "url": "https://github.com/Zyphra/zcookbook"
         }
-      ],
-      "doodle": "/assets/doodles/cookbook.svg"
+      ]
     },
     {
       "title": "Toward Conversational Agents with Context and Time Sensitive Long-Term Memory",
@@ -66,8 +64,7 @@
       "title": "Transformer Math 101",
       "url": "https://blog.eleuther.ai/transformer-math/",
       "where": "EleutherAI",
-      "year": "2023",
-      "doodle": "/assets/doodles/transformer-math.svg"
+      "year": "2023"
     }
   ],
   "code": [
@@ -94,20 +91,6 @@
   ],
   "appearances": [
     {
-      "title": "Optimizing AI Training and Inference on AWS Trainium (panel)",
-      "url": "https://www.aiinfra.live/",
-      "where": "AI Infra Summit 6",
-      "year": "2026",
-      "kind": "talk"
-    },
-    {
-      "title": "Scale-Out: Network Architectures for Distributed AI (panel moderator)",
-      "url": "https://www.ai-infra-summit.com/speakers/quentin-anthony",
-      "where": "AI Infra Summit",
-      "year": "2026",
-      "kind": "talk"
-    },
-    {
       "title": "Building Production Inference for Trillion-Parameter Models on AMD MI355X",
       "url": "https://www.youtube.com/watch?v=iWJQMcCq7KY",
       "where": "AMD Developer Central",
@@ -132,13 +115,6 @@
       "year": "2026",
       "kind": "podcast",
       "video": true
-    },
-    {
-      "title": "Measure a carpenter by hammer use and everything gets smacked",
-      "url": "https://devinterrupted.substack.com/p/measure-a-carpenter-by-hammer-use",
-      "where": "Dev Interrupted",
-      "year": "2026",
-      "kind": "podcast"
     },
     {
       "title": "Maximizing GPU Efficiency",

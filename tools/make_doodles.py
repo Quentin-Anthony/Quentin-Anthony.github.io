@@ -252,49 +252,10 @@ def mcr_dl():
     return d.svg("Four GPUs linked by three different styles of line")
 
 
-def transformer_math():
-    d = Doodle(11)
-    d.rect(30, 4, 60, 72, INK, 2.2)
-    d.rect(36, 10, 48, 20, BLUE, 1.8)
-    d.text(60, 25, "6PD", 15, BLUE, "middle", bold=True)
-    for r in range(3):
-        for c in range(4):
-            col = RED if (r, c) == (2, 3) else INK
-            d.rect(37 + c * 12, 36 + r * 12, 9, 8, col, 1.5, RED if col == RED else "none")
-    return d.svg("A calculator showing 6PD")
-
-
-def mup():
-    d = Doodle(12)
-    d.line(10, 70, 112, 70, INK, 1.6, amp=0.5)
-    d.line(10, 70, 10, 6, INK, 1.6, amp=0.5)
-    for color, lift, k in [(BLUE, 0, 0.022), (GREEN, 12, 0.018), (RED, 24, 0.014)]:
-        pts = [(x, 62 - lift - k * (x - 60) ** 2) for x in range(16, 108, 4)]
-        pts = [(x, max(y + d.j(1.0), 8)) for x, y in pts]
-        d._poly(pts, color, 2)
-    d.line(60, 10, 60, 68, INK, 1.4, "3 3", amp=0.3)
-    d.text(90, 74, "μP", 15, RED, "middle", bold=True)
-    return d.svg("Three loss curves for different model widths whose minimums line up")
-
-
-def cookbook():
-    d = Doodle(13)
-    d._poly([(22, 40), (98, 40), (92, 72), (28, 72)], INK, 2.2, fill="#d9d9d9", close=True)
-    d.line(16, 40, 104, 40, INK, 2.6)
-    d._poly([(22, 46), (12, 46), (12, 54), (24, 54)], INK, 2)
-    d._poly([(98, 46), (108, 46), (108, 54), (96, 54)], INK, 2)
-    for x in (44, 60, 76):
-        pts = [(x + 4 * math.sin(t / 3), 34 - t * 1.0) for t in range(0, 26, 2)]
-        d._poly(pts, GRAY, 1.8)
-    for i, x in enumerate((40, 56, 72)):
-        d.rect(x, 52, 10, 10, [RED, BLUE, GREEN][i], 1.6, [RED, BLUE, GREEN][i])
-    return d.svg("A cooking pot with steam and three colored blocks inside")
-
 
 DOODLES = {"zaya1": zaya1, "covenant-72b": covenant, "zyfa": zyfa, "zamba": zamba,
            "blackmamba": blackmamba, "codesign": codesign, "tree-attention": tree_attention,
-           "neox-pythia": neox_pythia, "rwkv": rwkv, "mcr-dl": mcr_dl,
-           "transformer-math": transformer_math, "mup": mup, "cookbook": cookbook}
+           "neox-pythia": neox_pythia, "rwkv": rwkv, "mcr-dl": mcr_dl}
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

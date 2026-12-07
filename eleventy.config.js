@@ -88,8 +88,6 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addGlobalData("buildYear", new Date().getFullYear());
 
-  eleventyConfig.addFilter("repoKey", (url) => (url.match(/github\.com\/([^/]+\/[^/#?]+)/) || [])[1]);
-  eleventyConfig.addFilter("starCount", (n) => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, "") + "k" : String(n));
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
   eleventyConfig.addFilter("longDate", (d) =>
     new Date(d).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })

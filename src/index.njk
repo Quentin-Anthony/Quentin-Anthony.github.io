@@ -43,25 +43,16 @@ layout: base.njk
 {% if links.length %} <span class="sub">({% for l in links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %})</span>{% endif %}
 {%- endmacro %}
 <h2 id="writing">Technical Writing</h2>
-<ul class="papers featured">
-  {%- for w in elsewhere.writing %}{% if w.doodle %}
-  <li>
-    <a class="doodle" href="{{ w.url }}" tabindex="-1" aria-hidden="true"><img src="{{ w.doodle }}" width="120" height="80" alt="" loading="lazy"></a>
-    <div><a href="{{ w.url }}">{{ w.title }}</a>{{ sublinks(w.links) }} <span class="sub">{{ w.where }}, {{ w.year }}</span></div>
-  </li>
-  {%- endif %}{% endfor %}
-</ul>
 <ul>
-  {%- for w in elsewhere.writing %}{% if not w.doodle %}
+  {%- for w in elsewhere.writing %}
   <li><a href="{{ w.url }}">{{ w.title }}</a>{{ sublinks(w.links) }} <span class="sub">{{ w.where }}, {{ w.year }}</span></li>
-  {%- endif %}{% endfor %}
+  {%- endfor %}
 </ul>
 
 <h2 id="code">Code</h2>
 <ul>
   {%- for c in elsewhere.code %}
-  {%- set n = stars[c.url | repoKey] %}
-  <li><a href="{{ c.url }}">{{ c.title }}</a>{% if n %} <span class="stars" title="GitHub stars">★ {{ n | starCount }}</span>{% endif %} <span class="sub">{{ c.note }}</span></li>
+  <li><a href="{{ c.url }}">{{ c.title }}</a> <span class="sub">{{ c.note }}</span></li>
   {%- endfor %}
 </ul>
 <p><a href="{{ site.github }}">All code (GitHub)</a></p>
