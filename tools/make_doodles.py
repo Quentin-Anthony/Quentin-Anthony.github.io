@@ -132,39 +132,51 @@ def covenant():
 
 
 def zyfa():
-    # A race car with number 8 and a lightning bolt: fast FP8 attention.
-    d = Doodle(31)
-    for y, x0 in [(36, 4), (46, 9), (56, 4)]:
-        d.line(x0, y, x0 + 20, y, GRAY, 2)
-    d._poly([(30, 58), (33, 45), (52, 42), (62, 30), (84, 30), (95, 42), (112, 46), (114, 58)], INK, 2.2, fill=RED, close=True)
-    d._poly([(64, 33), (82, 33), (89, 42), (60, 42)], INK, 1.8, fill="#cfe0ff", close=True)
-    d.ellipse(66, 50, 7, 7, INK, 1.6, "#ffffff", n=16)
-    d.text(66, 54, "8", 11, INK, "middle", bold=True)
-    d._poly([(83, 43), (78, 50), (82, 50), (79, 55), (88, 47), (84, 47), (87, 43)], INK, 1.2, fill=YELLOW, close=True)
-    for cx in (46, 98):
-        d.ellipse(cx, 60, 9, 9, INK, 2, INK, n=18)
-        d.ellipse(cx, 60, 3.2, 3.2, "#ffffff", 1, "#ffffff", n=10)
-    return d.svg("A red race car with the number 8 and a lightning bolt, with speed lines behind it")
+    # The softmax exponential, its FP8 staircase approximation, and the E4M3 bit layout.
+    d = Doodle(41)
+    ox, oy, w, h, k = 10, 44, 100, 38, 3.0
+    d.line(ox, oy, ox + w + 2, oy, INK, 1.6, amp=0.4)
+    d.line(ox, oy, ox, oy - h - 2, INK, 1.6, amp=0.4)
+    f = lambda t: oy - h * (math.exp(k * t) - 1) / (math.exp(k) - 1)
+    stairs, n = [], 8
+    for i in range(n):
+        t0, t1 = i / n, (i + 1) / n
+        y = f(t0)
+        stairs += [(ox + w * t0, y), (ox + w * t1, y)]
+        if i < n - 1:
+            stairs.append((ox + w * t1, f(t1)))
+    d._poly([(x + d.j(0.6), y + d.j(0.6)) for x, y in stairs], RED, 2)
+    d._poly([(ox + w * t / 40, f(t / 40) + d.j(0.5)) for t in range(41)], BLUE, 2.2)
+    d.text(ox + 14, 14, "eˣ", 14, BLUE, "middle", bold=True)
+    for i in range(8):
+        col = RED if i == 0 else (BLUE if i < 5 else GREEN)
+        d.rect(5 + i * 9, 54, 9, 14, INK, 1.4, col)
+    d.text(98, 66, "E4M3", 11, INK, "middle", bold=True)
+    return d.svg("An exponential curve with a red FP8 staircase approximation, above the 8 bits of an E4M3 number")
 
 
 def zamba():
-    # A snake whose body passes under the same magnifying glass twice: one shared attention block.
-    d = Doodle(32)
-    body = d.spline([(6, 66), (28, 54), (48, 34), (70, 28), (96, 20), (113, 36), (102, 57), (72, 48), (48, 45), (30, 33), (24, 27)])
-    d._poly(body, GREEN, 7)
-    for i in range(4, len(body) - 6, 7):
-        d.dot(*body[i], 1.5, "#0c5f0c")
-    hx, hy = 19, 24
-    d.line(hx - 6, hy, hx - 12, hy, RED, 1.5, amp=0)
-    d.line(hx - 12, hy, hx - 15, hy - 3, RED, 1.5, amp=0)
-    d.line(hx - 12, hy, hx - 15, hy + 3, RED, 1.5, amp=0)
-    d.ellipse(hx, hy, 8, 6, GREEN, 1.5, GREEN, n=16)
-    d.dot(hx - 2, hy - 2, 1.6, INK)
-    d.line(72, 50, 90, 70, INK, 5.5)
-    d.raw('<circle cx="60" cy="38" r="17" fill="#bfe3ff" fill-opacity="0.45"/>')
-    d.ellipse(60, 38, 17, 17, INK, 3, n=30)
-    d.raw('<path d="M50 30 Q53 25 59 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>')
-    return d.svg("A green snake whose body passes under one magnifying glass twice")
+    # A chain of Mamba blocks with one shared attention block feeding into it at two depths,
+    # which also takes the original embedding x0 as input.
+    d = Doodle(42)
+    y, bh, bw = 50, 14, 13
+    d.rect(3, y, bw, bh, INK, 1.6, "#d9d9d9")
+    d.text(3 + bw / 2, y + 10.5, "x₀", 9, INK, "middle", bold=True)
+    xs = [22 + 16 * i for i in range(6)]
+    prev = 3 + bw
+    for x in xs:
+        d.line(prev, y + bh / 2, x, y + bh / 2, INK, 1.4, amp=0.3)
+        d.rect(x, y, bw, bh, "#0c5f0c", 1.6, "#bfe6bf")
+        d.text(x + bw / 2, y + 10.5, "M", 9, "#0c5f0c", "middle", bold=True)
+        prev = x + bw
+    d.rect(46, 8, 36, 16, BLUE, 2, "#dde8ff")
+    d.text(64, 20, "attn", 11, BLUE, "middle", bold=True)
+    for i in (1, 4):
+        cx = xs[i] + bw / 2
+        d.arrow(64 + (cx - 64) * 0.35, 24, cx, y - 2, BLUE, 1.8, "3 2", head=4)
+    d._poly([(9.5, y - 1), (9.5 + d.j(0.6), 16), (44, 16 + d.j(0.6))], GRAY, 1.6)
+    d._poly([(40, 13), (44, 16), (40, 19)], GRAY, 1.6)
+    return d.svg("Six Mamba blocks in a chain, with one shared attention block feeding into two of them and taking the input embedding")
 
 
 def blackmamba():
@@ -214,27 +226,27 @@ def tree_attention():
 
 
 def neox_pythia():
-    # A mother duck marked 20B leading a line of ducklings: one family of open models.
-    d = Doodle(33)
-    ORANGE = "#f08a00"
-    d.line(2, 63, 118, 63, INK, 1.6, amp=0.6)
-
-    def duck(x, s, fill, label=None):
-        rx, ry, hr = 15 * s, 10 * s, 7.5 * s
-        by = 62 - ry
-        hx, hy = x - rx * 0.62, by - ry - hr * 0.35
-        d.ellipse(x, by, rx, ry, INK, 1.8 if s > 0.6 else 1.4, fill, n=22)
-        d._poly([(x + rx * 0.75, by - ry * 0.55), (x + rx * 1.3, by - ry * 1.0), (x + rx * 1.0, by + ry * 0.05)], INK, 1.4 if s > 0.6 else 1.1, fill=fill, close=True)
-        d.ellipse(hx, hy, hr, hr, INK, 1.8 if s > 0.6 else 1.4, fill, n=16)
-        d._poly([(hx - hr * 0.85, hy - hr * 0.1), (hx - hr * 1.75, hy + hr * 0.2), (hx - hr * 0.85, hy + hr * 0.45)], ORANGE, 1.2, fill=ORANGE, close=True)
-        d.dot(hx - hr * 0.3, hy - hr * 0.25, max(1.0, 1.4 * s), INK)
-        if label:
-            d.text(x + rx * 0.15, by + 3.5, label, 10, RED, "middle", bold=True)
-
-    duck(20, 0.82, "#ffffff", "20B")
-    for x, s in [(50, 0.55), (73, 0.48), (93.5, 0.42), (111, 0.36)]:
-        duck(x, s, YELLOW)
-    return d.svg("A white mother duck labeled 20B leading four yellow ducklings of decreasing size")
+    # GPT-NeoX's 3D parallelism: data-parallel replicas of a tensor x pipeline grid of GPUs.
+    d = Doodle(43)
+    cols, rows, c = 4, 2, 12
+    fx, fy = 24, 40
+    shifts = [(16, -12), (8, -6), (0, 0)]
+    for k, (sx, sy) in enumerate(shifts):
+        x0, y0 = fx + sx, fy + sy
+        front = k == len(shifts) - 1
+        for r in range(rows):
+            for q in range(cols):
+                d.rect(x0 + q * c, y0 + r * c, c, c, BLUE if front else GRAY, 1.6 if front else 1.2,
+                       "#dde8ff" if front else "#ffffff")
+    for (cx, cy) in [(fx, fy), (fx + cols * c, fy), (fx + cols * c, fy + rows * c)]:
+        d.line(cx, cy, cx + 16, cy - 12, GRAY, 1.1, amp=0.3)
+    d.arrow(fx, 74, fx + cols * c, 74, INK, 1.6, head=4)
+    d.text(fx + cols * c + 10, 77, "PP", 10, INK, "middle", bold=True)
+    d.arrow(fx - 7, fy + rows * c, fx - 7, fy, INK, 1.6, head=4)
+    d.text(fx - 7, fy - 5, "TP", 10, INK, "middle", bold=True)
+    d.arrow(fx + cols * c + 6, fy + rows * c - 2, fx + cols * c + 22, fy + rows * c - 14, RED, 1.6, head=4)
+    d.text(fx + cols * c + 32, fy + rows * c - 14, "DP", 10, RED, "middle", bold=True)
+    return d.svg("A tensor by pipeline grid of GPUs, repeated three times as data-parallel replicas")
 
 
 def rwkv():
