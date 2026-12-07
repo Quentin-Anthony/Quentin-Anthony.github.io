@@ -31,10 +31,11 @@ GitHub Pages builds from the Deploy workflow (Settings → Pages → Source: "Gi
 The template shows every element in use. In short:
 
 - Math: `$x$` inline and `$$ ... $$` on its own lines. Pages without math do not load the KaTeX stylesheet.
+- Diagrams: inline `<svg class="fig">` inside `<figure>` can use `currentColor`, `var(--link)`, and `var(--sub)` so it follows the light and dark themes. Add `diagram` to the class to keep its labels readable on phones.
 - Figures: a paragraph that contains only an image becomes a figure, and the quoted title becomes the caption: `![alt text](diagram.png "Caption.")`. Put the image file next to `index.md`.
 - Wide figures and tables: wrap them in `::: wide` and `:::` to extend past the text column on large screens.
-- Notes: wrap text in `::: note` and `:::` for a shaded aside.
-- Footnotes: `text[^name]` and, at the end of the post, `[^name]: Footnote text.`
+- Notes: wrap text in `::: note` and `:::` for a boxed note, or `::: aside` and `:::` for a long parenthetical set off with a left rule.
+- Footnotes: `text[^name]` and, at the end of the post, `[^name]: Footnote text.` On screens 1280px and wider, each note shows in the right margin beside its marker. On narrower screens, tapping the marker opens the note under its paragraph, and the full list stays at the bottom.
 - Code: fenced blocks with a language, for example ` ```python `.
 - Headings: `##` and `###` headings get anchor links automatically.
 

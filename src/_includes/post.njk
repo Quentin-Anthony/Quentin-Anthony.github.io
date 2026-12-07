@@ -16,3 +16,55 @@ layout: base.njk
     <p><a href="/blog/">← All posts</a></p>
   </footer>
 </article>
+<script>
+  // Footnotes. Wide screens: each note sits in the right margin beside its marker.
+  // Narrow screens: tapping a marker opens the note under its paragraph; the full list stays at the bottom.
+  (function () {
+    var art = document.querySelector(".post");
+    var refs = art ? Array.prototype.slice.call(art.querySelectorAll("sup.footnote-ref a")) : [];
+    if (!refs.length) return;
+    var wide = window.matchMedia("(min-width: 1280px)");
+    function noteHTML(a) {
+      var li = document.getElementById(a.getAttribute("href").slice(1));
+      var html = li ? li.innerHTML : "";
+      return html.replace(/<a[^>]*class="footnote-backref"[^>]*>[\s\S]*?<\/a>/g, "");
+    }
+    var side = refs.map(function (a) {
+      var el = document.createElement("aside");
+      el.className = "sidenote";
+      el.innerHTML = "<span class=\"sn-num\">" + a.textContent + "</span>" + noteHTML(a);
+      art.appendChild(el);
+      return el;
+    });
+    function layout() {
+      var base = art.getBoundingClientRect().top;
+      var next = 0;
+      refs.forEach(function (a, i) {
+        var top = Math.max(a.getBoundingClientRect().top - base - 4, next);
+        side[i].style.top = top + "px";
+        next = top + side[i].offsetHeight + 14;
+      });
+    }
+    refs.forEach(function (a, i) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (wide.matches) {
+          side[i].classList.add("hl");
+          setTimeout(function () { side[i].classList.remove("hl"); }, 1200);
+          return;
+        }
+        var block = a.closest("p, li, blockquote, .aside") || a.parentNode;
+        var open = block.nextElementSibling;
+        if (open && open.classList.contains("fn-inline") && open.dataset.ref === a.id) { open.remove(); return; }
+        var box = document.createElement("div");
+        box.className = "fn-inline";
+        box.dataset.ref = a.id;
+        box.innerHTML = "<span class=\"sn-num\">" + a.textContent + "</span>" + noteHTML(a);
+        block.parentNode.insertBefore(box, block.nextSibling);
+      });
+    });
+    layout();
+    window.addEventListener("resize", layout);
+    window.addEventListener("load", layout);
+  })();
+</script>

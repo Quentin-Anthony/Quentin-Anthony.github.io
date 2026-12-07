@@ -53,7 +53,13 @@ export default function (eleventyConfig) {
     .use(figures)
     .use(markdownItContainer, "note")
     .use(markdownItContainer, "wide")
+    .use(markdownItContainer, "aside")
     .use(katex, { throwOnError: false });
+  // Footnote markers show a bare number; the sidenote script in post.njk places them in the margin.
+  md.renderer.rules.footnote_caption = (tokens, idx) => {
+    const n = Number(tokens[idx].meta.id + 1).toString();
+    return tokens[idx].meta.subId > 0 ? `${n}:${tokens[idx].meta.subId}` : n;
+  };
   eleventyConfig.setLibrary("md", md);
 
   eleventyConfig.addPlugin(syntaxHighlight);
