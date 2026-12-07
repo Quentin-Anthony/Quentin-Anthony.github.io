@@ -21,7 +21,8 @@
         "label": "weights",
         "url": "https://huggingface.co/Zyphra/ZAYA1-8B"
       }
-    ]
+    ],
+    "doodle": "/assets/doodles/zaya1.svg"
   },
   {
     "title": "Covenant-72B",
@@ -37,7 +38,8 @@
         "label": "weights",
         "url": "https://huggingface.co/1Covenant/Covenant-72B"
       }
-    ]
+    ],
+    "doodle": "/assets/doodles/covenant-72b.svg"
   },
   {
     "title": "ZYFA",
@@ -53,7 +55,8 @@
         "label": "code",
         "url": "https://github.com/Zyphra/zyfa"
       }
-    ]
+    ],
+    "doodle": "/assets/doodles/zyfa.svg"
   },
   {
     "title": "Zamba and Zamba2",
@@ -69,7 +72,8 @@
         "label": "Zamba2",
         "url": "https://arxiv.org/abs/2411.15242"
       }
-    ]
+    ],
+    "doodle": "/assets/doodles/zamba.svg"
   },
   {
     "title": "BlackMamba",
@@ -85,21 +89,24 @@
         "label": "code",
         "url": "https://github.com/Zyphra/BlackMamba"
       }
-    ]
+    ],
+    "doodle": "/assets/doodles/blackmamba.svg"
   },
   {
     "title": "The Case for Co-Designing Model Architectures with Hardware",
     "url": "https://arxiv.org/abs/2401.14489",
     "year": "2024",
     "note": "Picking transformer shapes that run fast on GPUs.",
-    "links": []
+    "links": [],
+    "doodle": "/assets/doodles/codesign.svg"
   },
   {
     "title": "Tree Attention",
     "url": "https://arxiv.org/abs/2408.04093",
     "year": "2024",
     "note": "Long-context decoding as a tree reduction across GPUs.",
-    "links": []
+    "links": [],
+    "doodle": "/assets/doodles/tree-attention.svg"
   },
   {
     "title": "GPT-NeoX-20B and Pythia",
@@ -119,7 +126,8 @@
         "label": "code",
         "url": "https://github.com/EleutherAI/gpt-neox"
       }
-    ]
+    ],
+    "doodle": "/assets/doodles/neox-pythia.svg"
   },
   {
     "title": "RWKV",
@@ -135,13 +143,15 @@
         "label": "Eagle and Finch",
         "url": "https://arxiv.org/abs/2404.05892"
       }
-    ]
+    ],
+    "doodle": "/assets/doodles/rwkv.svg"
   },
   {
     "title": "MCR-DL",
     "url": "https://arxiv.org/abs/2303.08374",
     "year": "2023",
     "note": "Mix-and-match communication backends for deep learning.",
-    "links": []
+    "links": [],
+    "doodle": "/assets/doodles/mcr-dl.svg"
   }
 ]

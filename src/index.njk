@@ -26,11 +26,14 @@ layout: base.njk
 {%- endif %}
 
 <h2 id="papers">Selected papers</h2>
-<ul>
+<ul class="papers">
   {%- for w in selected %}
   <li>
-    <a href="{{ w.url }}">{{ w.title }}</a>, {{ w.year }}. {{ w.note }}
-    {%- if w.links.length %} <span class="sub">({% for l in w.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %})</span>{% endif %}
+    <a class="doodle" href="{{ w.url }}" tabindex="-1" aria-hidden="true"><img src="{{ w.doodle }}" width="120" height="80" alt="" loading="lazy"></a>
+    <div>
+      <a href="{{ w.url }}">{{ w.title }}</a>, {{ w.year }}. {{ w.note }}
+      {%- if w.links.length %} <span class="sub">({% for l in w.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %})</span>{% endif %}
+    </div>
   </li>
   {%- endfor %}
 </ul>

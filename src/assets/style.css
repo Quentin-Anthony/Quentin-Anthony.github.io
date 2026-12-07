@@ -183,3 +183,15 @@ figure.reveal:hover .reveal-answer, figure.reveal:focus .reveal-answer, figure.r
   .toc nav a { padding: 0.15rem 0 0.15rem 0.75rem; border-left: 2px solid var(--rule); }
   .toc nav a.current { border-left-color: var(--link); }
 }
+
+/* Selected papers: a Paint-style doodle beside each entry (drawn by tools/make_doodles.py) */
+.papers { list-style: none; padding: 0; }
+.papers li { display: flex; align-items: center; gap: 1rem; margin: 0 0 1rem; }
+.doodle { flex: none; display: block; }
+.doodle img { display: block; width: 108px; height: 72px; background: #fff; border: 1px solid var(--rule); transition: transform 0.15s ease; }
+.papers li:hover .doodle img { transform: rotate(-3deg) scale(1.04); }
+@media (prefers-reduced-motion: reduce) { .papers li:hover .doodle img { transform: none; } }
+@media (max-width: 34rem) {
+  .papers li { gap: 0.75rem; align-items: flex-start; }
+  .doodle img { width: 84px; height: 56px; }
+}

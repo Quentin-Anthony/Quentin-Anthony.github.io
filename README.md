@@ -7,11 +7,13 @@ Source for [quentin-anthony.github.io](https://quentin-anthony.github.io). [Elev
 | Path | Contents |
 | --- | --- |
 | `src/_data/site.json` | Name, profile links, the Google Scholar link, and the site URL |
-| `src/_data/selected.json` | "Selected work" on the home page |
+| `src/_data/selected.json` | "Selected papers" on the home page. Each entry's `doodle` points to its picture. |
+| `src/assets/doodles/` | The Paint-style picture beside each selected paper. Replace any of them with your own drawing (PNG or SVG, 3:2) and update `doodle` in `selected.json`. |
+| `tools/make_doodles.py` | Draws the doodles in `src/assets/doodles/`. Rerunning it overwrites them. |
 | `src/_data/elsewhere.json` | "Technical Writing", "Code", "Talks", and "Podcasts and interviews" on the home page |
 | `src/index.njk` | Home page layout and the one-line description |
 | `src/blog/<slug>/index.md` | One blog post, with its images in the same folder |
-| `src/blog/index.njk` | The `/blog/` page, which lists posts or shows "Coming soon." |
+| `src/blog/index.njk` | The `/blog/` page, which lists post titles or shows "Coming soon." |
 | `post-template/` | A sample post that uses every supported element. It sits outside `src/`, so it is never published. |
 | `src/assets/style.css` | All styles. The color variables at the top set both themes. |
 | `src/_includes/` | Page and post layouts |
