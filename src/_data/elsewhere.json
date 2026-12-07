@@ -40,7 +40,8 @@
           "label": "code",
           "url": "https://github.com/EleutherAI/nanoGPT-mup"
         }
-      ]
+      ],
+      "doodle": "/assets/doodles/mup.svg"
     },
     {
       "title": "The Zyphra Training Cookbook",
@@ -52,7 +53,8 @@
           "label": "code",
           "url": "https://github.com/Zyphra/zcookbook"
         }
-      ]
+      ],
+      "doodle": "/assets/doodles/cookbook.svg"
     },
     {
       "title": "Toward Conversational Agents with Context and Time Sensitive Long-Term Memory",
@@ -64,7 +66,8 @@
       "title": "Transformer Math 101",
       "url": "https://blog.eleuther.ai/transformer-math/",
       "where": "EleutherAI",
-      "year": "2023"
+      "year": "2023",
+      "doodle": "/assets/doodles/transformer-math.svg"
     }
   ],
   "code": [
@@ -89,36 +92,85 @@
       "note": "Minimal MPI for learning."
     }
   ],
-  "talks": [
+  "appearances": [
     {
       "title": "Optimizing AI Training and Inference on AWS Trainium (panel)",
       "url": "https://www.aiinfra.live/",
       "where": "AI Infra Summit 6",
-      "year": "2026"
+      "year": "2026",
+      "kind": "talk"
     },
     {
       "title": "Scale-Out: Network Architectures for Distributed AI (panel moderator)",
       "url": "https://www.ai-infra-summit.com/speakers/quentin-anthony",
       "where": "AI Infra Summit",
-      "year": "2026"
+      "year": "2026",
+      "kind": "talk"
     },
     {
       "title": "Building Production Inference for Trillion-Parameter Models on AMD MI355X",
       "url": "https://www.youtube.com/watch?v=iWJQMcCq7KY",
       "where": "AMD Developer Central",
-      "year": "2026"
+      "year": "2026",
+      "kind": "talk",
+      "video": true,
+      "youtube": "iWJQMcCq7KY"
     },
     {
       "title": "GPU Interconnects and How to Make Them Go Brrr",
       "url": "https://www.youtube.com/watch?v=NNKc4CHa0iE",
       "where": "Beyond Summit",
-      "year": "2026"
+      "year": "2026",
+      "kind": "talk",
+      "video": true,
+      "youtube": "NNKc4CHa0iE"
+    },
+    {
+      "title": "Advancing AI 2026 floor interview, with Anush Elangovan",
+      "url": "https://x.com/MTSlive/status/2080815212169752973",
+      "where": "MTS",
+      "year": "2026",
+      "kind": "podcast",
+      "video": true
+    },
+    {
+      "title": "Measure a carpenter by hammer use and everything gets smacked",
+      "url": "https://devinterrupted.substack.com/p/measure-a-carpenter-by-hammer-use",
+      "where": "Dev Interrupted",
+      "year": "2026",
+      "kind": "podcast"
     },
     {
       "title": "Maximizing GPU Efficiency",
       "url": "https://www.youtube.com/watch?v=9p9IS8wt0g0",
       "where": "Beyond CUDA Summit",
-      "year": "2025"
+      "year": "2025",
+      "kind": "talk",
+      "video": true,
+      "youtube": "9p9IS8wt0g0"
+    },
+    {
+      "title": "How Zyphra went all-in on AMD + Why Devs feel faster with AI but are slower",
+      "url": "https://www.youtube.com/watch?v=-gE1cesJF9M",
+      "where": "Latent Space",
+      "year": "2025",
+      "kind": "podcast",
+      "video": true,
+      "youtube": "-gE1cesJF9M"
+    },
+    {
+      "title": "Unpacking METR's findings: Does AI slow developers down?",
+      "url": "https://getdx.com/podcast/metrs-ai-findings/",
+      "where": "Engineering Enablement",
+      "year": "2025",
+      "kind": "podcast"
+    },
+    {
+      "title": "How Zyphra is Cutting AI Training Costs with AMD GPUs",
+      "url": "https://beyondcuda.transistor.fm/episodes/how-zyphra-is-cutting-ai-training-costs-with-amd-gpus",
+      "where": "Beyond CUDA",
+      "year": "2025",
+      "kind": "podcast"
     },
     {
       "title": "HPC for LLMs",
@@ -130,75 +182,59 @@
           "label": "part 2",
           "url": "https://www.youtube.com/watch?v=sV5-AKbRb6A"
         }
-      ]
+      ],
+      "kind": "talk",
+      "video": true,
+      "youtube": "DlckKpsPwN4"
     },
     {
       "title": "HPC for LLMs",
       "url": "https://www.youtube.com/watch?v=gCKb09nhzus",
       "where": "Mila AI @ Scale workshop",
-      "year": "2024"
-    },
-    {
-      "title": "EleutherAI: DL Research in the Open",
-      "url": "https://drive.google.com/file/d/1_f7praHHSp2rScaRmYfYiQkLAoHIx0eT/view",
-      "where": "Neural Scaling Laws workshop (Mila)",
-      "year": "2023"
-    }
-  ],
-  "podcasts": [
-    {
-      "title": "Advancing AI 2026 floor interview, with Anush Elangovan",
-      "url": "https://x.com/MTSlive/status/2080815212169752973",
-      "where": "MTS",
-      "year": "2026"
-    },
-    {
-      "title": "Measure a carpenter by hammer use and everything gets smacked",
-      "url": "https://devinterrupted.substack.com/p/measure-a-carpenter-by-hammer-use",
-      "where": "Dev Interrupted",
-      "year": "2026"
-    },
-    {
-      "title": "How Zyphra went all-in on AMD + Why Devs feel faster with AI but are slower",
-      "url": "https://www.youtube.com/watch?v=-gE1cesJF9M",
-      "where": "Latent Space",
-      "year": "2025"
-    },
-    {
-      "title": "Unpacking METR's findings: Does AI slow developers down?",
-      "url": "https://getdx.com/podcast/metrs-ai-findings/",
-      "where": "Engineering Enablement",
-      "year": "2025"
-    },
-    {
-      "title": "How Zyphra is Cutting AI Training Costs with AMD GPUs",
-      "url": "https://beyondcuda.transistor.fm/episodes/how-zyphra-is-cutting-ai-training-costs-with-amd-gpus",
-      "where": "Beyond CUDA",
-      "year": "2025"
+      "year": "2024",
+      "kind": "talk",
+      "video": true,
+      "youtube": "gCKb09nhzus"
     },
     {
       "title": "Optimizing AI Models",
       "url": "https://www.youtube.com/watch?v=7ZQApILwNCE",
       "where": "AMD Developer Central",
-      "year": "2024"
+      "year": "2024",
+      "kind": "podcast",
+      "video": true,
+      "youtube": "7ZQApILwNCE"
     },
     {
       "title": "Training Zamba: A Hybrid Model Master Class",
       "url": "https://www.cognitiverevolution.ai/training-zamba-a-hybrid-model-master-class-with-zyphras-quentin-anthony",
       "where": "The Cognitive Revolution",
-      "year": "2024"
+      "year": "2024",
+      "kind": "podcast"
+    },
+    {
+      "title": "EleutherAI: DL Research in the Open",
+      "url": "https://drive.google.com/file/d/1_f7praHHSp2rScaRmYfYiQkLAoHIx0eT/view",
+      "where": "Neural Scaling Laws workshop (Mila)",
+      "year": "2023",
+      "kind": "talk",
+      "video": true
     },
     {
       "title": "The Mathematics of Training LLMs",
       "url": "https://www.latent.space/p/transformers-math",
       "where": "Latent Space",
-      "year": "2023"
+      "year": "2023",
+      "kind": "podcast"
     },
     {
       "title": "How we made Cerebras-GPT",
       "url": "https://www.youtube.com/watch?v=QmmNgiFuIog",
       "where": "Cerebras",
-      "year": "2023"
+      "year": "2023",
+      "kind": "podcast",
+      "video": true,
+      "youtube": "QmmNgiFuIog"
     }
   ]
 }

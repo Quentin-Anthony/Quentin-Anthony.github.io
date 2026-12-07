@@ -10,7 +10,8 @@ Source for [quentin-anthony.github.io](https://quentin-anthony.github.io). [Elev
 | `src/_data/selected.json` | "Selected papers" on the home page. Each entry's `doodle` points to its picture. |
 | `src/assets/doodles/` | The Paint-style picture beside each selected paper. Replace any of them with your own drawing (PNG or SVG, 3:2) and update `doodle` in `selected.json`. |
 | `tools/make_doodles.py` | Draws the doodles in `src/assets/doodles/`. Rerunning it overwrites them. |
-| `src/_data/elsewhere.json` | "Technical Writing", "Code", "Talks", and "Podcasts and interviews" on the home page |
+| `src/_data/elsewhere.json` | "Technical Writing", "Code", and "Talks and podcasts" on the home page. A writing entry with a `doodle` is shown first, with its picture. In `appearances`, `kind` is `talk` or `podcast`, `video: true` adds a "video" tag, and `youtube` (a video ID) shows its thumbnail on hover. |
+| `src/_data/stars.js` | Fetches GitHub star counts for the Code repos each time the site builds. If GitHub can't be reached, the counts are left out. |
 | `src/index.njk` | Home page layout and the one-line description |
 | `src/blog/<slug>/index.md` | One blog post, with its images in the same folder |
 | `src/blog/index.njk` | The `/blog/` page, which lists post titles or shows "Coming soon." |

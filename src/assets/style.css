@@ -195,3 +195,24 @@ figure.reveal:hover .reveal-answer, figure.reveal:focus .reveal-answer, figure.r
   .papers li { gap: 0.75rem; align-items: flex-start; }
   .doodle img { width: 84px; height: 56px; }
 }
+
+/* Featured writing: the same doodle rows as Selected papers, a little smaller */
+.featured { margin-bottom: 0.6rem; }
+.featured .doodle img { width: 84px; height: 56px; }
+
+/* Code: GitHub star counts, filled in at build time */
+.stars { color: var(--sub); font-size: 0.9em; white-space: nowrap; }
+
+/* Talks and podcasts: a hand-drawn icon for the type instead of a bullet */
+.appearances { list-style: none; padding-left: 0; }
+.appearances li { display: flex; gap: 0.55rem; align-items: flex-start; position: relative; }
+.appearances .kind { flex: none; width: 18px; height: 18px; margin-top: 0.2rem; color: var(--fg); }
+.tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.72rem; color: var(--sub); border: 1px solid var(--rule); padding: 0 0.3rem; vertical-align: 0.12em; }
+/* On wide screens with a mouse, hovering a video entry shows its YouTube thumbnail in the right margin. */
+.peek { display: none; }
+@media (hover: hover) and (min-width: 1120px) {
+  .appearances li:hover .peek {
+    display: block; position: absolute; left: calc(100% + 1.5rem); top: -0.3rem; width: 200px; height: auto;
+    border: 1px solid var(--rule); transform: rotate(2deg); pointer-events: none;
+  }
+}

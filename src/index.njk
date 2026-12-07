@@ -39,32 +39,47 @@ layout: base.njk
 </ul>
 <p><a href="{{ site.scholar }}">All papers (Google Scholar)</a></p>
 
+{%- macro sublinks(links) -%}
+{% if links.length %} <span class="sub">({% for l in links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %})</span>{% endif %}
+{%- endmacro %}
 <h2 id="writing">Technical Writing</h2>
+<ul class="papers featured">
+  {%- for w in elsewhere.writing %}{% if w.doodle %}
+  <li>
+    <a class="doodle" href="{{ w.url }}" tabindex="-1" aria-hidden="true"><img src="{{ w.doodle }}" width="120" height="80" alt="" loading="lazy"></a>
+    <div><a href="{{ w.url }}">{{ w.title }}</a>{{ sublinks(w.links) }} <span class="sub">{{ w.where }}, {{ w.year }}</span></div>
+  </li>
+  {%- endif %}{% endfor %}
+</ul>
 <ul>
-  {%- for w in elsewhere.writing %}
-  <li><a href="{{ w.url }}">{{ w.title }}</a>{% if w.links.length %} <span class="sub">({% for l in w.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}, {% endif %}{% endfor %})</span>{% endif %} <span class="sub">{{ w.where }}, {{ w.year }}</span></li>
-  {%- endfor %}
+  {%- for w in elsewhere.writing %}{% if not w.doodle %}
+  <li><a href="{{ w.url }}">{{ w.title }}</a>{{ sublinks(w.links) }} <span class="sub">{{ w.where }}, {{ w.year }}</span></li>
+  {%- endif %}{% endfor %}
 </ul>
 
 <h2 id="code">Code</h2>
 <ul>
   {%- for c in elsewhere.code %}
-  <li><a href="{{ c.url }}">{{ c.title }}</a> <span class="sub">{{ c.note }}</span></li>
+  {%- set n = stars[c.url | repoKey] %}
+  <li><a href="{{ c.url }}">{{ c.title }}</a>{% if n %} <span class="stars" title="GitHub stars">★ {{ n | starCount }}</span>{% endif %} <span class="sub">{{ c.note }}</span></li>
   {%- endfor %}
 </ul>
 <p><a href="{{ site.github }}">All code (GitHub)</a></p>
 
-<h2 id="talks">Talks</h2>
-<ul>
-  {%- for t in elsewhere.talks %}
-  <li><a href="{{ t.url }}">{{ t.title }}</a>{% for p in t.parts %} (<a href="{{ p.url }}">{{ p.label }}</a>){% endfor %} <span class="sub">{{ t.where }}, {{ t.year }}</span></li>
-  {%- endfor %}
-</ul>
-
-<h2 id="podcasts">Podcasts and interviews</h2>
-<ul>
-  {%- for t in elsewhere.podcasts %}
-  <li><a href="{{ t.url }}">{{ t.title }}</a> <span class="sub">{{ t.where }}, {{ t.year }}</span></li>
+<h2 id="talks">Talks and podcasts</h2>
+<ul class="appearances">
+  {%- for t in elsewhere.appearances %}
+  <li class="{{ t.kind }}">
+    {%- if t.kind == "talk" %}
+    <svg class="kind" viewBox="0 0 18 18" role="img" aria-label="Talk"><path d="M2.6 2.4 L15.3 2.2 L15.5 10.6 L2.4 10.8 Z" fill="none" stroke="#1f5bff" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 10.8 L9.1 15.6 M5.2 15.8 L12.9 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    {%- else %}
+    <svg class="kind" viewBox="0 0 18 18" role="img" aria-label="Podcast"><rect x="6.1" y="1.4" width="5.8" height="9.4" rx="2.9" fill="none" stroke="#e3261b" stroke-width="1.7"/><path d="M3.3 8.2 Q9.2 16.4 14.8 8.1 M9 12.6 L9.1 16.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    {%- endif %}
+    <span><a href="{{ t.url }}">{{ t.title }}</a>{% for p in t.parts %} (<a href="{{ p.url }}">{{ p.label }}</a>){% endfor %}{% if t.video %} <span class="tag">video</span>{% endif %} <span class="sub">{{ t.where }}, {{ t.year }}</span></span>
+    {%- if t.youtube %}
+    <img class="peek" src="https://i.ytimg.com/vi/{{ t.youtube }}/mqdefault.jpg" width="320" height="180" alt="" loading="lazy">
+    {%- endif %}
+  </li>
   {%- endfor %}
 </ul>
 
@@ -76,7 +91,6 @@ layout: base.njk
     <a href="#writing">Writing</a>
     <a href="#code">Code</a>
     <a href="#talks">Talks</a>
-    <a href="#podcasts">Podcasts</a>
   </nav>
 </aside>
 <script>

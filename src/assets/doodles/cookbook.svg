@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80" role="img" aria-label="A cooking pot with steam and three colored blocks inside">
+<rect width="120" height="80" fill="#ffffff"/>
+<path d="M22.0 40.0 L98.0 40.0 L92.0 72.0 L28.0 72.0 Z" fill="#d9d9d9" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.0 40.0 L33.6 39.7 L51.2 40.2 L68.8 40.2 L86.4 40.5 L104.0 40.0" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.0 46.0 L12.0 46.0 L12.0 54.0 L24.0 54.0" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98.0 46.0 L108.0 46.0 L108.0 54.0 L96.0 54.0" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44.0 34.0 L46.5 32.0 L47.9 30.0 L47.6 28.0 L45.8 26.0 L43.2 24.0 L41.0 22.0 L40.0 20.0 L40.7 18.0 L42.9 16.0 L45.5 14.0 L47.5 12.0 L48.0 10.0" fill="none" stroke="#9a9a9a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.0 34.0 L62.5 32.0 L63.9 30.0 L63.6 28.0 L61.8 26.0 L59.2 24.0 L57.0 22.0 L56.0 20.0 L56.7 18.0 L58.9 16.0 L61.5 14.0 L63.5 12.0 L64.0 10.0" fill="none" stroke="#9a9a9a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76.0 34.0 L78.5 32.0 L79.9 30.0 L79.6 28.0 L77.8 26.0 L75.2 24.0 L73.0 22.0 L72.0 20.0 L72.7 18.0 L74.9 16.0 L77.5 14.0 L79.5 12.0 L80.0 10.0" fill="none" stroke="#9a9a9a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.6 51.7 L49.6 51.7 L50.3 61.6 L40.0 61.7 Z" fill="#e3261b" stroke="#e3261b" stroke-width="0.01" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.6 51.7 L41.6 51.5 L43.6 51.6 L45.6 52.0 L47.6 51.8 L49.6 51.7" fill="none" stroke="#e3261b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M49.6 51.7 L50.2 53.6 L50.1 55.6 L50.3 57.6 L49.8 59.6 L50.3 61.6" fill="none" stroke="#e3261b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50.3 61.6 L48.2 61.3 L46.2 61.3 L44.1 61.3 L42.1 61.4 L40.0 61.7" fill="none" stroke="#e3261b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.0 61.7 L40.4 59.6 L40.1 57.7 L39.6 55.7 L40.0 53.7 L39.6 51.7" fill="none" stroke="#e3261b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.0 52.3 L66.1 51.9 L65.8 61.9 L55.8 61.5 Z" fill="#1f5bff" stroke="#1f5bff" stroke-width="0.01" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.0 52.3 L58.0 52.5 L60.0 52.4 L62.1 52.5 L64.1 52.2 L66.1 51.9" fill="none" stroke="#1f5bff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66.1 51.9 L66.0 53.9 L65.8 55.9 L66.3 57.9 L65.7 59.9 L65.8 61.9" fill="none" stroke="#1f5bff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M65.8 61.9 L63.8 61.9 L61.8 62.1 L59.8 62.0 L57.8 61.6 L55.8 61.5" fill="none" stroke="#1f5bff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55.8 61.5 L55.6 59.7 L55.8 57.8 L56.0 56.0 L55.8 54.2 L56.0 52.3" fill="none" stroke="#1f5bff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71.6 52.0 L81.7 51.7 L81.6 61.8 L71.5 62.2 Z" fill="#1a9e1a" stroke="#1a9e1a" stroke-width="0.01" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71.6 52.0 L73.6 52.3 L75.6 51.8 L77.6 52.0 L79.7 52.1 L81.7 51.7" fill="none" stroke="#1a9e1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M81.7 51.7 L82.1 53.7 L82.0 55.7 L81.4 57.8 L81.3 59.8 L81.6 61.8" fill="none" stroke="#1a9e1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M81.6 61.8 L79.6 61.8 L77.6 62.3 L75.5 62.1 L73.5 61.8 L71.5 62.2" fill="none" stroke="#1a9e1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71.5 62.2 L71.8 60.1 L71.8 58.1 L71.3 56.1 L71.9 54.0 L71.6 52.0" fill="none" stroke="#1a9e1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
