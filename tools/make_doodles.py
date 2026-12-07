@@ -81,6 +81,22 @@ class Doodle:
         self.dot(hx + 2 * head, hy - 1.5 * head, 1.3 * head, eye)
         return pts
 
+    def spline(self, pts, n=8):
+        """Catmull-Rom curve through pts, sampled n points per segment."""
+        P = [pts[0]] + list(pts) + [pts[-1]]
+        out = []
+        for i in range(1, len(P) - 2):
+            p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+            for k in range(n):
+                t = k / n
+                out.append(tuple(0.5 * (2 * p1[j] + (-p0[j] + p2[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t * t
+                                       + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * t ** 3) for j in (0, 1)))
+        out.append(pts[-1])
+        return out
+
+    def raw(self, svg):
+        self.parts.append(svg)
+
     def svg(self, label):
         body = "\n".join(self.parts)
         return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80" '
@@ -116,33 +132,39 @@ def covenant():
 
 
 def zyfa():
-    d = Doodle(3)
-    n, sz, x0, y0 = 5, 11, 7, 11
-    for r in range(n):
-        for c in range(r + 1):
-            if r == 3:
-                d.rect(x0 + c * sz, y0 + r * sz, sz, sz, RED, 1.6, RED)
-            else:
-                d.rect(x0 + c * sz, y0 + r * sz, sz, sz, INK, 1.6)
-    d._poly([(x0 + 5 * sz + 3, y0 + 3 * sz + 5.5), (x0 + 5 * sz + 9, y0 + 3 * sz + 5.5)], RED, 2)
-    d._poly([(x0 + 5 * sz + 6, y0 + 3 * sz + 2.5), (x0 + 5 * sz + 9, y0 + 3 * sz + 5.5), (x0 + 5 * sz + 6, y0 + 3 * sz + 8.5)], RED, 2)
-    d._poly([(94, 3), (74, 33), (87, 33), (77, 58), (108, 24), (94, 24), (106, 3)], INK, 2, fill=YELLOW, close=True)
-    d.text(92, 76, "FP8", 17, RED, "middle", bold=True)
-    return d.svg("A causal grid of attention tiles with one row in red, next to a lightning bolt and FP8")
+    # A race car with number 8 and a lightning bolt: fast FP8 attention.
+    d = Doodle(31)
+    for y, x0 in [(36, 4), (46, 9), (56, 4)]:
+        d.line(x0, y, x0 + 20, y, GRAY, 2)
+    d._poly([(30, 58), (33, 45), (52, 42), (62, 30), (84, 30), (95, 42), (112, 46), (114, 58)], INK, 2.2, fill=RED, close=True)
+    d._poly([(64, 33), (82, 33), (89, 42), (60, 42)], INK, 1.8, fill="#cfe0ff", close=True)
+    d.ellipse(66, 50, 7, 7, INK, 1.6, "#ffffff", n=16)
+    d.text(66, 54, "8", 11, INK, "middle", bold=True)
+    d._poly([(83, 43), (78, 50), (82, 50), (79, 55), (88, 47), (84, 47), (87, 43)], INK, 1.2, fill=YELLOW, close=True)
+    for cx in (46, 98):
+        d.ellipse(cx, 60, 9, 9, INK, 2, INK, n=18)
+        d.ellipse(cx, 60, 3.2, 3.2, "#ffffff", 1, "#ffffff", n=10)
+    return d.svg("A red race car with the number 8 and a lightning bolt, with speed lines behind it")
 
 
 def zamba():
-    d = Doodle(4)
-    body = d.snake(6, 92, 60, 9, 1.75, GREEN, GREEN, INK, w=7, head=1.25)
-    for i in range(3, 38, 6):
-        x, y = body[i]
-        d.dot(x, y, 1.4, "#0c5f0c")
-    d.rect(36, 4, 46, 21, BLUE, 2.2)
-    d.text(59, 19, "attn", 14, BLUE, "middle", bold=True)
-    for i, sx in [(6, 44), (19, 59), (32, 74)]:
-        x, y = body[i]
-        d.arrow(sx, 26, x, y - 7, BLUE, 1.8, "3 3", head=5)
-    return d.svg("A big green snake with one shared attention block feeding into it in three places")
+    # A snake whose body passes under the same magnifying glass twice: one shared attention block.
+    d = Doodle(32)
+    body = d.spline([(6, 66), (28, 54), (48, 34), (70, 28), (96, 20), (113, 36), (102, 57), (72, 48), (48, 45), (30, 33), (24, 27)])
+    d._poly(body, GREEN, 7)
+    for i in range(4, len(body) - 6, 7):
+        d.dot(*body[i], 1.5, "#0c5f0c")
+    hx, hy = 19, 24
+    d.line(hx - 6, hy, hx - 12, hy, RED, 1.5, amp=0)
+    d.line(hx - 12, hy, hx - 15, hy - 3, RED, 1.5, amp=0)
+    d.line(hx - 12, hy, hx - 15, hy + 3, RED, 1.5, amp=0)
+    d.ellipse(hx, hy, 8, 6, GREEN, 1.5, GREEN, n=16)
+    d.dot(hx - 2, hy - 2, 1.6, INK)
+    d.line(72, 50, 90, 70, INK, 5.5)
+    d.raw('<circle cx="60" cy="38" r="17" fill="#bfe3ff" fill-opacity="0.45"/>')
+    d.ellipse(60, 38, 17, 17, INK, 3, n=30)
+    d.raw('<path d="M50 30 Q53 25 59 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>')
+    return d.svg("A green snake whose body passes under one magnifying glass twice")
 
 
 def blackmamba():
@@ -192,29 +214,27 @@ def tree_attention():
 
 
 def neox_pythia():
-    d = Doodle(8)
-    base = 72
+    # A mother duck marked 20B leading a line of ducklings: one family of open models.
+    d = Doodle(33)
+    ORANGE = "#f08a00"
+    d.line(2, 63, 118, 63, INK, 1.6, amp=0.6)
 
-    def column(x, shaft, h, color, fill="none"):
-        cap = shaft + 5
-        d.rect(x - (cap - shaft) / 2, base - h, cap, 4, color, 1.6, fill)
-        d.rect(x, base - h + 4, shaft, h - 8, color, 1.6, fill)
-        d.rect(x - (cap - shaft) / 2, base - 4, cap, 4, color, 1.6, fill)
-        if fill == "none":
-            for k in range(1, 3 if shaft < 10 else 4):
-                fx = x + shaft * k / (3 if shaft < 10 else 4)
-                d.line(fx, base - h + 6, fx, base - 6, color, 1, amp=0.4)
+    def duck(x, s, fill, label=None):
+        rx, ry, hr = 15 * s, 10 * s, 7.5 * s
+        by = 62 - ry
+        hx, hy = x - rx * 0.62, by - ry - hr * 0.35
+        d.ellipse(x, by, rx, ry, INK, 1.8 if s > 0.6 else 1.4, fill, n=22)
+        d._poly([(x + rx * 0.75, by - ry * 0.55), (x + rx * 1.3, by - ry * 1.0), (x + rx * 1.0, by + ry * 0.05)], INK, 1.4 if s > 0.6 else 1.1, fill=fill, close=True)
+        d.ellipse(hx, hy, hr, hr, INK, 1.8 if s > 0.6 else 1.4, fill, n=16)
+        d._poly([(hx - hr * 0.85, hy - hr * 0.1), (hx - hr * 1.75, hy + hr * 0.2), (hx - hr * 0.85, hy + hr * 0.45)], ORANGE, 1.2, fill=ORANGE, close=True)
+        d.dot(hx - hr * 0.3, hy - hr * 0.25, max(1.0, 1.4 * s), INK)
+        if label:
+            d.text(x + rx * 0.15, by + 3.5, label, 10, RED, "middle", bold=True)
 
-    for i, h in enumerate([14, 20, 27, 35, 44]):
-        column(8 + i * 15, 7, h, BLUE)
-    column(92, 14, 64, RED)
-    for k in range(1, 4):
-        d.line(92 + 14 * k / 4, base - 58, 92 + 14 * k / 4, base - 6, "#ffffff", 1, amp=0.4)
-    d.rect(88, base - 64, 22, 4, RED, 1.6, RED)
-    d.rect(88, base - 4, 22, 4, RED, 1.6, RED)
-    d.text(68, 17, "20B", 15, RED, "middle", bold=True)
-    d.line(2, base + 1, 118, base + 1, INK, 1.8, amp=0.6)
-    return d.svg("Greek columns of increasing height, ending in a tall red column labeled 20B")
+    duck(20, 0.82, "#ffffff", "20B")
+    for x, s in [(50, 0.55), (73, 0.48), (93.5, 0.42), (111, 0.36)]:
+        duck(x, s, YELLOW)
+    return d.svg("A white mother duck labeled 20B leading four yellow ducklings of decreasing size")
 
 
 def rwkv():
