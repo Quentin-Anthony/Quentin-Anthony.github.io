@@ -80,7 +80,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "node_modules/katex/dist/katex.min.css": "assets/katex/katex.min.css" });
   eleventyConfig.addPassthroughCopy({ "node_modules/katex/dist/fonts/*.woff2": "assets/katex/fonts" });
   // Images and other files that sit next to a post's index.md.
-  eleventyConfig.addPassthroughCopy("src/blog/**/*.{png,jpg,jpeg,gif,svg,webp,mp4,pdf}");
+  eleventyConfig.addPassthroughCopy("src/blog/*/*.{png,jpg,jpeg,gif,svg,webp,mp4,pdf,js}");
 
   eleventyConfig.addCollection("posts", (api) =>
     api.getFilteredByGlob("src/blog/*/index.md").sort((a, b) => b.date - a.date)

@@ -139,6 +139,14 @@ sup.footnote-ref a { text-decoration: none; padding: 0 0.15em; font-weight: 600;
 .spoiler { background: var(--fg); color: transparent; border-radius: 2px; padding: 0 0.2em; transition: color 0.2s, background 0.2s; }
 .spoiler a { color: transparent; }
 figure.reveal { cursor: pointer; }
-figure.reveal:hover .spoiler, figure.reveal:focus .spoiler, figure.reveal:focus-within .spoiler, .spoiler:focus { background: transparent; color: var(--fg); }
+figure.reveal:hover .spoiler, figure.reveal:focus .spoiler, figure.reveal:focus-within .spoiler, figure.reveal.open .spoiler, .spoiler:focus { background: transparent; color: var(--fg); }
 figure.reveal:focus { outline: none; }
-figure.reveal img { width: 100%; max-width: 520px; }
+
+/* Illusion: the version with guide lines fades in over the original on hover, focus, or tap. */
+.reveal-stack { position: relative; width: 100%; max-width: 520px; margin: 0 auto; }
+.reveal-stack img { display: block; width: 100%; height: auto; }
+.reveal-stack .reveal-answer { position: absolute; inset: 0; opacity: 0; transition: opacity 0.35s; }
+figure.reveal:hover .reveal-answer, figure.reveal:focus .reveal-answer, figure.reveal:focus-within .reveal-answer, figure.reveal.open .reveal-answer { opacity: 1; }
+
+/* Advice-as-gradients animation (drawn on a canvas; see grad-anim.js in the post folder). */
+.grad-fig canvas { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }

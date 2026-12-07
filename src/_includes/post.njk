@@ -17,6 +17,10 @@ layout: base.njk
   </footer>
 </article>
 <script>
+  // Reveal figures (the illusion): a tap or click toggles the answer, for touch screens that never hover.
+  document.querySelectorAll("figure.reveal").forEach(function (f) {
+    f.addEventListener("click", function (e) { if (!e.target.closest("a")) f.classList.toggle("open"); });
+  });
   // Footnotes. Wide screens: each note sits in the right margin beside its marker.
   // Narrow screens: tapping a marker opens the note under its paragraph; the full list stays at the bottom.
   (function () {
