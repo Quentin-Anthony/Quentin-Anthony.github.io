@@ -14,7 +14,7 @@ layout: base.njk
   {%- endfor %}
 </p>
 
-<h2><a href="/blog/">Blog</a></h2>
+<h2 id="blog"><a href="/blog/">Blog</a></h2>
 {%- if collections.posts.length %}
 <ul>
   {%- for post in collections.posts %}
@@ -25,7 +25,7 @@ layout: base.njk
 <p>Coming soon.</p>
 {%- endif %}
 
-<h2>Selected work</h2>
+<h2 id="papers">Selected papers</h2>
 <ul>
   {%- for w in selected %}
   <li>
@@ -36,28 +36,28 @@ layout: base.njk
 </ul>
 <p><a href="{{ site.scholar }}">All papers (Google Scholar)</a></p>
 
-<h2>Technical Writing</h2>
+<h2 id="writing">Technical Writing</h2>
 <ul>
   {%- for w in elsewhere.writing %}
   <li><a href="{{ w.url }}">{{ w.title }}</a> <span class="sub">{{ w.where }}, {{ w.year }}</span></li>
   {%- endfor %}
 </ul>
 
-<h2>Code</h2>
+<h2 id="code">Code</h2>
 <ul>
   {%- for c in elsewhere.code %}
   <li><a href="{{ c.url }}">{{ c.title }}</a> <span class="sub">{{ c.note }}</span></li>
   {%- endfor %}
 </ul>
 
-<h2>Talks</h2>
+<h2 id="talks">Talks</h2>
 <ul>
   {%- for t in elsewhere.talks %}
   <li><a href="{{ t.url }}">{{ t.title }}</a>{% for p in t.parts %} (<a href="{{ p.url }}">{{ p.label }}</a>){% endfor %} <span class="sub">{{ t.where }}, {{ t.year }}</span></li>
   {%- endfor %}
 </ul>
 
-<h2>Podcasts and interviews</h2>
+<h2 id="podcasts">Podcasts and interviews</h2>
 <ul>
   {%- for t in elsewhere.podcasts %}
   <li><a href="{{ t.url }}">{{ t.title }}</a> <span class="sub">{{ t.where }}, {{ t.year }}</span></li>

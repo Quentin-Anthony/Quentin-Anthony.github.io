@@ -5,7 +5,7 @@
   --bg: #121212;
   --fg: #f0f0f0;
   --sub: #c8c8c8;
-  --link: #9ec5ff;
+  --link: #8ab4f8;
   --rule: #3a3a3a;
   --code-bg: #1e1e1e;
   --tok-comment: #9a9a9a;
@@ -42,10 +42,13 @@ html {
 body {
   max-width: 44rem;
   margin: 0 auto;
-  padding: 2.5rem 1.25rem 2rem;
+  padding: 1.25rem 1.25rem 2rem;
 }
 
-a { color: var(--link); }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+html { scroll-behavior: smooth; }
+[id] { scroll-margin-top: 1rem; }
 
 h1 { font-size: 1.7rem; margin: 0; }
 h2 { font-size: 1.15rem; margin: 2.2rem 0 0.6rem; }
@@ -60,9 +63,11 @@ li { margin: 0 0 0.4rem; }
 .intro { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.25rem; }
 .headshot { width: 150px; height: 150px; display: block; flex: none; }
 
-/* Header on pages other than the home page */
-.site-header { display: flex; justify-content: space-between; margin-bottom: 2rem; }
-.site-header nav a { margin-left: 1rem; }
+/* Top navigation bar on every page */
+.site-header { border-bottom: 1px solid var(--rule); padding-bottom: 0.6rem; margin-bottom: 2rem; }
+.site-header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.2rem 1.1rem; }
+.site-header nav a { color: var(--fg); }
+.site-header nav a.active { color: var(--link); }
 
 /* Posts */
 .post h1 { font-size: 1.9rem; line-height: 1.25; }
@@ -104,10 +109,12 @@ pre { background: var(--code-bg); padding: 0.8rem 1rem; overflow-x: auto; line-h
 
 /* Footer */
 .site-footer { display: flex; justify-content: space-between; margin-top: 3.5rem; font-size: 0.9rem; color: var(--sub); }
-.site-footer button { font: inherit; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+.site-footer button { font: inherit; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; }
+.site-footer button:hover { text-decoration: underline; }
 
 @media (max-width: 34rem) {
   .headshot { width: 110px; height: 110px; }
+  .site-header nav { justify-content: space-between; gap: 0.2rem 0.7rem; font-size: 0.94rem; }
   /* Diagrams keep readable labels on phones and scroll sideways instead of shrinking. */
   figure:has(svg.diagram) { overflow-x: auto; }
   svg.fig.diagram { min-width: 520px; }
