@@ -134,3 +134,11 @@ sup.footnote-ref a { text-decoration: none; padding: 0 0.15em; font-weight: 600;
   .sidenote.hl { color: var(--fg); }
   .footnotes-sep, .footnotes { display: none; }
 }
+
+/* Spoiler text: hidden until the reader hovers over or taps the figure, or focuses the text. */
+.spoiler { background: var(--fg); color: transparent; border-radius: 2px; padding: 0 0.2em; transition: color 0.2s, background 0.2s; }
+.spoiler a { color: transparent; }
+figure.reveal { cursor: pointer; }
+figure.reveal:hover .spoiler, figure.reveal:focus .spoiler, figure.reveal:focus-within .spoiler, .spoiler:focus { background: transparent; color: var(--fg); }
+figure.reveal:focus { outline: none; }
+figure.reveal img { width: 100%; max-width: 520px; }

@@ -1,7 +1,7 @@
 ---
-title: "On Orgs, Experience, and Credentials"
+title: "On Experience and Credentials for AI Labs"
 date: 2026-12-06
-description: "Non-technical advice on PhDs, labs, gaining experience, and standing out, written on a plane."
+description: "Non-technical advice on PhDs, AI labs, gaining experience, and standing out, written on a plane."
 ---
 
 *Non-technical advice post I wrote on a plane. I was reading the [discourse](https://x.com/niloofar_mire/status/2119974277038633296) around [niloofar](https://x.com/niloofar_mire) and [will depue](https://x.com/willdepue) and wanted to speak a bit on this from my perspective, specifically on orgs, gaining experience, and credentials/title. I am not some sage and instead view this as a public diary entry of items I would have benefited from or find myself sharing often. I start with a ton of pretext (I HATE implied or unsubstantiated statements) so feel free to skip around if you already know portions or just don't give a fuck.*
@@ -10,14 +10,9 @@ First off the primary point of a PhD is to teach someone how to do research. It'
 
 This logic of learning without the degree, however, extends to bachelor's and masters as well in two main ways here. First, while one can gain breadth of expertise by oneself, the point of formal institutions is to give external reward signals (in <=masters these are grades and internships, in PhD this is advisor feedback and peer review). They provide the beaten path for those who don't know what they don't know, and are prone to pitfalls and local optima. This, I believe, is why each of these degrees looks so easy in hindsight and partially why "don't get x degree like I did" is common advice. Knowledge is like an optical illusion, and once you see the "correct" image it's hard to see what you saw at the onset.
 
-<figure>
-<svg class="fig" viewBox="0 0 700 170" role="img" aria-label="The word HINDSIGHT, drawn only by the shadows of its letters">
-<g font-family="'Arial Black', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="112" text-anchor="middle">
-<text x="361" y="131" textLength="640" lengthAdjust="spacingAndGlyphs" style="fill: currentColor">HINDSIGHT</text>
-<text x="350" y="120" textLength="640" lengthAdjust="spacingAndGlyphs" style="fill: var(--bg)">HINDSIGHT</text>
-</g>
-</svg>
-<figcaption>Only the shadows of the letters are drawn. Once you read the word, it is hard to go back to seeing loose shapes.</figcaption>
+<figure class="reveal" tabindex="0">
+<img src="cowboy-illusion.jpg" width="931" height="935" alt="An ink drawing on a wall that looks at first like a large dark insect">
+<figcaption>What do you see? Hover over or tap the image for the answer: <span class="spoiler">a cowboy in a hat</span>. Image from <a href="https://www.reddit.com/r/opticalillusions/comments/1ud7y59/not_sure_whats_the_mechanism_but_you_cannot_unsee/">r/opticalillusions</a>.</figcaption>
 </figure>
 
 Secondly there is considerable vestigial baggage in institutional goals/incentives and the students' goals. Bachelors are meant to give you an education, not to prep you for a job. PhD is meant to prepare you for academia, not for industry research. Seemingly subtle distinctions that are important to understand going in.
@@ -26,33 +21,11 @@ With the above two in mind, I myself seriously weighed skipping bachelors, and t
 
 ::: aside
 For example I'm currently learning ballet and getting back into sketching. Sketching is easier to self-judge and communicate the 2d concepts, so it can be learned via books and videos. Ballet basically requires live and in-person instruction since it's hard to communicate feedback offline, and in established mediums like books or virtually. Every move spans time and space, and each frame requires high-fidelity precision on the entire body state, and there are countless foundational pitfalls that require costly unlearning. Similarly, the mechanics of the attn op are easy to convey by reading a paper, but distributed training concepts needs some cluster time, and finally learning training alchemy/intuition needs tons of costly empirical ablation experience or rare open logbooks. The degree of whether you need an external institution to get good at what you want depends on your subject of choice or circumstance. From my pov ofc I COULD learn most of what I know now by running MPI on my laptop and use loopback on its GPU to simulate and then train a bunch of tiny models on it with a bunch of textbooks ready to go, but get real I would likely not be able to do this as quickly due to not knowing yet what is representative and making uncorrected errors.
-
-<figure>
-<svg class="fig diagram" viewBox="0 0 700 190" role="img" aria-label="A spectrum from learnable alone to needing an institution: sketching and the attention op on the left, distributed training in the middle, training intuition and ballet on the right">
-<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" style="fill: currentColor">
-<line x1="30" y1="95" x2="662" y2="95" style="stroke: currentColor" stroke-width="2"/>
-<path d="M662 89 L674 95 L662 101 Z"/>
-<circle cx="80" cy="95" r="7" style="fill: var(--link)"/>
-<text x="80" y="72" text-anchor="middle">Sketching</text>
-<circle cx="190" cy="95" r="7" style="fill: var(--link)"/>
-<text x="190" y="125" text-anchor="middle">Attention op</text>
-<circle cx="360" cy="95" r="7" style="fill: var(--link)"/>
-<text x="360" y="72" text-anchor="middle">Distributed training</text>
-<circle cx="520" cy="95" r="7" style="fill: var(--link)"/>
-<text x="520" y="125" text-anchor="middle">Training intuition</text>
-<circle cx="630" cy="95" r="7" style="fill: var(--link)"/>
-<text x="630" y="72" text-anchor="middle">Ballet</text>
-<text x="30" y="170" style="fill: var(--sub)">Books, videos, papers</text>
-<text x="674" y="170" text-anchor="end" style="fill: var(--sub)">In-person feedback, costly experience</text>
-</g>
-</svg>
-<figcaption>How much an outside institution helps, for the examples above.</figcaption>
-</figure>
 :::
 
 Basically I am saying that essentially any use or non-use of education to reach your goals is acceptable as long as you've thought it through, and the only losers here are those who expect to passively gain desired outcomes by osmosis in their education program. It sounds obvious by itself which is why I'm so laborious with context to make it more concrete. Gotta poke your head up periodically, think through where you are and where you wanna be, make a decision, then trust the process for a bit, rinse/repeat with the feedback. Otherwise you spend the whole time in agonizing indecision, and grab onto some collection of external advice that likely isn't applicable enough to you.
 
-Corporate labs, ai research nonprofits, and startup neolabs are actually great environments for PhD skills and are more direct + better paying than academic programs. This is largely due to them being full of recently minted PhDs in STEM cell fields (physics, math, stats, comp sci) who have the research ability without the massive paycheck requirements of those already in the field. Actually, the field is so rapidly moving that [crystallized intelligence](https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence) can be harmful (outdated priors, disconnect between perceived seniority and ability, unwillingness to be or look like a beginner), so those with higher fluid/crystallized intelligence ratios and less self importance will thrive.
+Corporate labs, ai research nonprofits, and startup neolabs are actually great environments for PhD skills and are more direct + better paying than academic programs. This is largely due to them being full of recently minted PhDs in STEM cell fields (physics, math, stats, comp sci) who have the research ability without the massive paycheck requirements of those already in the field. Actually, the field is so rapidly moving that crystallized intelligence can be harmful (outdated priors, disconnect between perceived seniority and ability, unwillingness to be or look like a beginner), so those with higher fluid/crystallized intelligence ratios and less self importance will thrive.
 
 As a lengthy sidenote, selective pursuits of established knowledge is enormously helpful, since many recent papers tend to laboriously rediscover old theory. I can definitely say this is true in my subfield of perf optim, and I often find it massively more useful to go to source papers and re-derive why their finding was most appropriate in their context rather than take their final design and try to port it to current reality.[^recomp] There are similar opportunities reading old textbooks on HPC, scientific computing, and numerical analysis. Ultimately a large part of our field nowadays is to know enough first principles to act as verifier for model output perf optims, push back when they or someone else is pushing something that doesn't add up, and enough willingness for visceral hands-on to find all the weird edge cases that smooth first principles don't appear to initially imply.
 
@@ -62,53 +35,7 @@ This leads me to my thesis here. Just like going back and deriving why original 
 
 This is vague advice so let me give some heuristics. The first is to follow your genuine interest in some topic, get totally up to speed on it, then share your unique take on either the learning process (evergreen from [@swyx](https://x.com/swyx): [Learn In Public](https://swyx.io/learn-in-public)) or on something you did to help the topic, or both in succession. This is especially useful for positions like ai research bc you're demonstrating lit review and some research. You stand out here via novelty (new or underexplored topics, or a new take on an existing topic). Don't write some rehash blog on "understanding the attention mechanism" with obviously zero-shot Claude animations I can get that anywhere. But you can absolutely share novel things about something as explored as attention by digging deep and following your curiosity and unique perspective. The reader can tell when you actually deeply understand the topic yourself, because you'll know what to include and how to convey it. Other heuristics for how to know if you're on the right track are to focus on the substance of progress instead of the appearance, including to yourself. It should feel mentally perspiratory, otherwise it's too easy to be worth doing or too hard to really engage/grok.
 
-Even my advice here is reheated "[the next Zuckerberg won't make a social network](https://en.wikipedia.org/wiki/Zero_to_One)" advice. You're not gonna become a young billionaire like [alexandr wang](https://en.wikipedia.org/wiki/Alexandr_Wang) by making the 1000th RL data company selling to openai/anthropic give me a fucking break. I think of advice as kind of like optimization theory. Each piece of advice comes with implicit/explicit assumptions and tends to be overgeneralized, and is a proposed gradient tensor in some optimization landscape scored by your custom personal loss function. Applying everyone's grads just cancels out, so one must apply it selectively in the context of your landscape and scored by your loss function.
-
-<figure>
-<svg class="fig diagram" viewBox="0 0 700 270" role="img" aria-label="Left: eight advice arrows from one point in all directions, which sum to almost nothing. Right: on a loss landscape, the two arrows that point downhill are applied and the rest are ignored.">
-<defs>
-<marker id="ah-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" style="fill: currentColor"/></marker>
-<marker id="ah-link" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" style="fill: var(--link)"/></marker>
-<marker id="ah-sub" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" style="fill: var(--sub)"/></marker>
-</defs>
-<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" style="fill: currentColor">
-<text x="170" y="24" text-anchor="middle">Applying everyone's advice</text>
-<g style="stroke: currentColor" stroke-width="2" marker-end="url(#ah-fg)">
-<line x1="170" y1="140" x2="230" y2="140"/>
-<line x1="170" y1="140" x2="115" y2="135"/>
-<line x1="170" y1="140" x2="170" y2="90"/>
-<line x1="170" y1="140" x2="175" y2="188"/>
-<line x1="170" y1="140" x2="210" y2="180"/>
-<line x1="170" y1="140" x2="128" y2="102"/>
-<line x1="170" y1="140" x2="135" y2="175"/>
-<line x1="170" y1="140" x2="203" y2="103"/>
-</g>
-<circle cx="170" cy="140" r="5" style="fill: var(--link)"/>
-<text x="170" y="240" text-anchor="middle" style="fill: var(--sub)">The sum barely moves you</text>
-<text x="525" y="24" text-anchor="middle">Applying advice that fits your landscape</text>
-<g fill="none" style="stroke: var(--sub)" stroke-width="1.2">
-<ellipse cx="575" cy="130" rx="120" ry="80"/>
-<ellipse cx="575" cy="130" rx="80" ry="52"/>
-<ellipse cx="575" cy="130" rx="40" ry="26"/>
-</g>
-<text x="575" y="135" text-anchor="middle" style="fill: var(--sub)">min</text>
-<g style="stroke: var(--sub)" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#ah-sub)">
-<line x1="440" y1="200" x2="395" y2="215"/>
-<line x1="440" y1="200" x2="432" y2="236"/>
-<line x1="440" y1="200" x2="405" y2="170"/>
-</g>
-<g style="stroke: var(--link)" stroke-width="2.5" marker-end="url(#ah-link)">
-<line x1="440" y1="200" x2="498" y2="168"/>
-<line x1="440" y1="200" x2="486" y2="150"/>
-</g>
-<circle cx="440" cy="200" r="5" style="fill: var(--link)"/>
-<text x="525" y="262" text-anchor="middle" style="fill: var(--sub)">Solid: applied. Dashed: ignored.</text>
-</g>
-</svg>
-<figcaption>Advice as gradients. Summed together they cancel. Picked to fit your own loss, they move you downhill.</figcaption>
-</figure>
-
-Everything is a unique context-dependent zeitgeist-capturing thrust except for everything that isn't. You're not gonna get the certainty you're seeking from anyone, including me, so spend that time introspecting, playing with first principles and re-deriving, understanding your field of interest until its present shortcomings are obvious or your disinterest is obvious. Good luck, and don't forget to share your findings so that I can learn about it!
+Even my advice here is reheated "the next Zuckerberg won't make a social network" advice. You're not gonna become a young billionaire like alexandr wang by making the 1000th RL data company selling to openai/anthropic give me a fucking break. I think of advice as kind of like optimization theory. Each piece of advice comes with implicit/explicit assumptions and tends to be overgeneralized, and is a proposed gradient tensor in some optimization landscape scored by your custom personal loss function. Applying everyone's grads just cancels out, so one must apply it selectively in the context of your landscape and scored by your loss function. Everything is a unique context-dependent zeitgeist-capturing thrust except for everything that isn't. You're not gonna get the certainty you're seeking from anyone, including me, so spend that time introspecting, playing with first principles and re-deriving, understanding your field of interest until its present shortcomings are obvious or your disinterest is obvious. Good luck, and don't forget to share your findings so that I can learn about it!
 
 [^politics]: Unless the problem is human ofc, including yourself, in which case you need to navigate politics.
 
