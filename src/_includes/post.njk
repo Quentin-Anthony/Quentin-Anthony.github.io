@@ -6,7 +6,6 @@ layout: base.njk
     <h1>{{ title }}</h1>
     <p class="meta">
       <time datetime="{{ page.date | isoDate }}">{{ page.date | longDate }}</time>
-      · {{ content | readingTime }}
       {%- if draft %} · draft{% endif %}
     </p>
   </header>
