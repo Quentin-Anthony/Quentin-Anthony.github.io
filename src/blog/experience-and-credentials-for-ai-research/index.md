@@ -4,7 +4,7 @@ date: 2026-12-06
 description: "Non-technical advice on PhDs, AI research labs, gaining experience, and standing out, written on a plane."
 ---
 
-*Non-technical advice post I wrote on a plane. I was reading the [discourse](https://x.com/niloofar_mire/status/2119974277038633296) around [niloofar](https://x.com/niloofar_mire) and [will depue](https://x.com/willdepue) and wanted to speak a bit on this from my perspective, specifically on orgs, gaining experience, and credentials/title. I am not some sage and instead view this as a public diary entry of items I would have benefited from or find myself sharing often. I start with a ton of context (I HATE implied or unsubstantiated statements) so feel free to skip around if you already know portions or just don't give a fuck.*
+*Non-technical advice post I wrote on a plane. I was reading the [discourse](https://x.com/niloofar_mire/status/2119974277038633296) around [niloofar](https://x.com/niloofar_mire) and [will depue](https://x.com/willdepue) and wanted to speak a bit on this from my perspective, specifically on orgs, gaining experience, and credentials/title. I am not some sage and instead view this as a public diary entry of items I would have benefited from or find myself sharing often. I start with a ton of preamble (I HATE implied or unsubstantiated statements) so feel free to skip around if you already know portions or just don't give a fuck.*
 
 ## What degrees are actually for
 
