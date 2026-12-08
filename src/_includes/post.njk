@@ -35,23 +35,36 @@ layout: base.njk
     var side = refs.map(function (a) {
       var el = document.createElement("aside");
       el.className = "sidenote";
-      el.innerHTML = "<span class=\"sn-num\">" + a.textContent + "</span>" + noteHTML(a);
+      el.innerHTML = "<div class=\"sn-body\"><span class=\"sn-num\">" + a.textContent + "</span>" + noteHTML(a) + "</div>" +
+        "<button type=\"button\" class=\"sn-more\">more</button>";
+      el.querySelector(".sn-more").addEventListener("click", function () {
+        var open = el.classList.toggle("open");
+        this.textContent = open ? "less" : "more";
+        layout();
+      });
       art.appendChild(el);
       return el;
     });
+    // A margin note that would push the next note more than SLACK px below its marker starts
+    // collapsed, with a "more" button. The last note never needs collapsing.
+    var SLACK = 200;
     function layout() {
       var base = art.getBoundingClientRect().top;
+      var tops = refs.map(function (a) { return a.getBoundingClientRect().top - base - 4; });
       var next = 0;
       refs.forEach(function (a, i) {
-        var top = Math.max(a.getBoundingClientRect().top - base - 4, next);
-        side[i].style.top = top + "px";
-        next = top + side[i].offsetHeight + 14;
+        var el = side[i], top = Math.max(tops[i], next);
+        var full = el.querySelector(".sn-body").scrollHeight;
+        el.classList.toggle("long", i < refs.length - 1 && top + full + 14 > tops[i + 1] + SLACK);
+        el.style.top = top + "px";
+        next = top + el.offsetHeight + 14;
       });
     }
     refs.forEach(function (a, i) {
       a.addEventListener("click", function (e) {
         e.preventDefault();
         if (wide.matches) {
+          if (side[i].classList.contains("long") && !side[i].classList.contains("open")) side[i].querySelector(".sn-more").click();
           side[i].classList.add("hl");
           setTimeout(function () { side[i].classList.remove("hl"); }, 1200);
           return;
